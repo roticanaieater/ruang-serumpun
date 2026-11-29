@@ -632,7 +632,15 @@ const budayaPatternSymbols = [
   "/images/symbols/sentani.svg",
   "/images/symbols/minang.svg",
   "/images/symbols/keris_melayu.svg",
-  "/images/symbols/bali.svg"
+  "/images/symbols/bali.svg",
+  "/images/symbols/betawi.svg",
+  "/images/symbols/cirebon.svg",
+  "/images/symbols/dayak_kalbar.svg",
+  "/images/symbols/dayak_kaltim.svg",
+  "/images/symbols/gorontalo.svg",
+  "/images/symbols/jawa.svg",
+  "/images/symbols/karo.svg",
+  "/images/symbols/keris_jawa.svg",
 ];
 
 const daftarBudayaWarisan = [
@@ -752,35 +760,64 @@ async function buildMultiSymbolPatternMask(tileLayer, symbolUrls = []) {
 
   if (!loadedInners.length) return;
 
+  // Helper Fisher-Yates Shuffle
+  const shuffleIndices = (arr) => {
+    const copy = [...arr];
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  };
+
   const cellSize = 120;
   const iconScale = 0.62;
   const iconOffset = (cellSize * (1 - iconScale)) / 2;
+
   const cols = loadedInners.length;
+  const rows = 6; // Jumlah baris unik ke bawah (6 baris x 120px = 720px, mencakup 1 layar penuh tanpa pengulangan vertikal)
   const totalWidth = cols * cellSize;
-  const totalHeight = cellSize * 2;
+  const totalHeight = rows * cellSize;
 
+  const baseIndices = Array.from({ length: cols }, (_, i) => i);
   const tilesMarkup = [];
+  let prevRowIndices = [];
 
-  for (let col = 0; col < cols; col++) {
-    const x1 = col * cellSize + iconOffset;
-    const y1 = iconOffset;
-    tilesMarkup.push(
-      `<g transform="translate(${x1.toFixed(1)}, ${y1.toFixed(1)}) scale(${iconScale})">${loadedInners[col]}</g>`
-    );
+  for (let row = 0; row < rows; row++) {
+    let rowIndices = shuffleIndices(baseIndices);
 
-    const shiftedIdx = (col + Math.floor(cols / 2)) % cols;
-    const rawX2 = col * cellSize + cellSize / 2 + iconOffset;
-    const y2 = cellSize + iconOffset;
+    // Hindari simbol yang sama persis berada tepat di atas/bawahnya (jika ikon > 2)
+    if (cols > 2 && prevRowIndices.length) {
+      let attempts = 0;
+      while (
+        attempts < 10 &&
+        rowIndices.some((val, colIdx) => val === prevRowIndices[colIdx])
+      ) {
+        rowIndices = shuffleIndices(baseIndices);
+        attempts++;
+      }
+    }
+    prevRowIndices = rowIndices;
 
-    tilesMarkup.push(
-      `<g transform="translate(${rawX2.toFixed(1)}, ${y2.toFixed(1)}) scale(${iconScale})">${loadedInners[shiftedIdx]}</g>`
-    );
+    const isOddRow = row % 2 === 1;
+    const xShift = isOddRow ? cellSize / 2 : 0;
+    const yPos = row * cellSize + iconOffset;
 
-    if (col === cols - 1) {
-      const wrapX2 = rawX2 - totalWidth;
+    for (let col = 0; col < cols; col++) {
+      const symbolMarkup = loadedInners[rowIndices[col]];
+      const xPos = col * cellSize + xShift + iconOffset;
+
       tilesMarkup.push(
-        `<g transform="translate(${wrapX2.toFixed(1)}, ${y2.toFixed(1)}) scale(${iconScale})">${loadedInners[shiftedIdx]}</g>`
+        `<g transform="translate(${xPos.toFixed(1)}, ${yPos.toFixed(1)}) scale(${iconScale})">${symbolMarkup}</g>`
       );
+
+      // Duplikat elemen paling kanan di sisi kiri (-totalWidth) khusus baris bergeser agar looping seamless
+      if (isOddRow && col === cols - 1) {
+        const wrapX = xPos - totalWidth;
+        tilesMarkup.push(
+          `<g transform="translate(${wrapX.toFixed(1)}, ${yPos.toFixed(1)}) scale(${iconScale})">${symbolMarkup}</g>`
+        );
+      }
     }
   }
 
