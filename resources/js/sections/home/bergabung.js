@@ -1,6 +1,4 @@
-// resources/js/sections/home/mari-bergabung.js
 import { LANDSCAPE_ASSETS, TRIBE_CHARACTER_ASSETS } from '../../assets/media-assets.js';
-
 const TRIBE_CARDS = [
       {
         id: 'melayu',

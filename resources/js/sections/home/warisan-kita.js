@@ -1,5 +1,6 @@
 // resources/js/sections/home/budaya.js
 import { svgFileCache, injectExternalSvg } from '../../utils/svg-loader.js';
+import { injectExternalSvg } from '../../utils/svg-loader.js';
 
 const budayaPatternSymbols = [
     '/images/symbols/nias.svg',

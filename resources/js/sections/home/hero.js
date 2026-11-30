@@ -1,4 +1,4 @@
-import { HERO_BG_ASSETS } from '../../media-assets.js';
+import { HERO_BG_ASSETS } from '../../assets/media-assets.js';
 
 export function initHeroRotation() {
     const layerA = document.getElementById('hero-bg-layer-a');

@@ -1,6 +1,5 @@
 // resources/js/sections/home/sejarah-nusantara.js
 import { injectExternalSvg } from '../../utils/svg-loader.js';
-
 // ===========================================================================
 // 1. DATA & LOGIKA RIWAYAT NEGERI
 // ===========================================================================
