@@ -125,7 +125,7 @@
               data-tooltip-text="Jawa Timur" style="stroke-width:1.18804" />
             <path class="map-region indonesia" id="region-jakarta"
               d="m241.8 331.8 2.1.4.9-.5 1.6-.1v2.4l-.5 1-.8.2.1.6.2.5-.2 1.1h-.2l-1-.5-1 .3-.2-.2.3-.8h-.7l-.5-.8-.2-.9-.4-.1v-.8l-.7-.4V332l.7-.3z"
-              data-logo="{{ asset('images/flags/regions/jakarta.svg') }}"
+              data-logo="{{ asset('images/flags/regions/Coat_of_arms_of_Jakarta.svg') }}"
               data-tooltip-text="Jakarta" style="stroke-width:1.18804" />
             <path class="map-region indonesia" id="region-jateng"
               d="m343.5 345.2-.2.4-.2-.1-.2.2v.7l-.1.2-.8.1-.3 1.7-.5.1-.3.7 1.1.8-.2.5.2 1-.2.4v.6l-.7 1.6-.8.8-1.2.6v-.1l-.3.2-.2-.1-.3.2-.4 1h.6l-.2.7.3.2v.3l-.6-.1-.3-.4-1.3-.3-.9-.6-1.4-.5-.5-.7h-.3v.2l-.5.2-.4-.1-.1.1-.3.8.2.2-.1.5v.6l-.5 1.1.4 1.2.3.4v.8l.2 1 .7.4-.2.8v1.3l1 .8h1.1l-.1.7.7 1.5-.4.3-.2.8-.8.8-.3.1-.3-.3h-.5l-.1-.3-.8.2-.2.2v.4l-.3.2.1 1.2-.5.9-.6-.4-1 .7-1.6-.4-.8 1.1-.3 1.1.2 1-1.4-.4v-.6h-.1l-.3.2v-.1l.2-.8h-.2l-.4.5-.3-.2v-1l-.6-1.8.3-.7v-1.3l.3-1v-1l-.3-.3-.3.4-.4-.6-.4-.1-.2.2h-.5l-.2-.3-.3.3-.2-.2-1.3.3-.2-.4-.3-.1-.4.2-.5-.4-.4-.1-1-4.6-2.8 2.2-.7 1-.3-.3v-.7l-.2-.2-.3.2-1.5-.2-.8.2-.2.5.4.4-.1 1-.4.6-.4.1-.2.5-.5.3-.3 1.5h-.7l-2-.7-4.3-1.2-4-.6-.5-.2-1.5.3-.5-.4.2-.6-2.2-.5-3.7-.3-.9.1-.7.4-.2.4-.1.5.2.2h.4l.1.1-.2.3-4.4-1-.6.2-.2-.4.2-.3-.3-.1.3-.4h.6l.2-.3h.5v-.2l-.3-.1-1 .3-.5-.3-.9-.8.4-.6v-.6l-.3-1-.4-.5-.1-.6.1-.5-.6-.7-.1-.6-.6-.5h-1.4l-.3-.2h-.2l-.1-1 .6-1v-.5l-.4-.4v-.6l1.2-.6h.4l.4.3h.7l.6-.7h.8l.3-.4v-.4l.1-.5v-.3l.2-.3v-.4l-.7-.5v-.7l-.1-.6.5-.7.3-.2.7-1V345l.2.3-.2.3h.4l.3.6 2 .5.2-.4h.4l.8-.6h.4l.4-.4.2 1 .8.8h1l.5.3 1.5.2h.9l.7-.2h.5l1.2-.2 1.2-.7.8-.8 1.2 1.2 1.7.2 4.5 1.5 1-.1.8.2.9-.1 2.8-1 .4-.2.1-.3 1 .3.5 1 1 .3.5.3 1.2.4 1.3-.3.1.3.8-.3v-.5l.5-.8.3-.9.7-.6.4-.9h-.6l-.2-.3h.5l-.3-.5h.4l.3.1.5-.3.8-1-.1-1 .3-.1v-1.1l.6-.8-.3-.3.3-.2.8-1 1.3-.4h.6l.4-.4 1.5-.1 1 .2.5-.1 1.3.4 1.3 3.6.7 1 1.3.3.8.5 2.7.2 1.7-.7.2-.6.6-.3.3.3.5-.1.8.3z"
@@ -502,6 +502,20 @@
           </div>
         </div>
 
+        <div onclick="appendSearchTerm('Gayo')" class="cursor-pointer group h-16 sm:h-[72px] max-h-[74px] rounded-2xl overflow-hidden shadow-sm hover:shadow-lg hover:scale-[1.03] border border-slate-200/90 dark:border-slate-800 bg-white/95 dark:bg-[#1a212b] hover:bg-amber-400 dark:hover:bg-amber-400 border-l-4 border-l-ungu-2 transition-all duration-200 flex items-stretch">
+          <div class="flex-1 px-3.5 py-2 flex flex-col justify-center min-w-0 select-none">
+            <div class="w-5 h-5 flex items-center mb-1 text-slate-400 dark:text-slate-500 group-hover:text-slate-950 transition-colors">
+              <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor">
+                <polygon points="12,2 15,8 21,9 17,14 18,20 12,17 6,20 7,14 3,9 9,8"/>
+              </svg>
+            </div>
+            <h4 class="text-base sm:text-lg font-black tracking-tight leading-none text-slate-800 dark:text-slate-100 group-hover:text-slate-950 transition-colors truncate">Gayo</h4>
+          </div>
+          <div class="h-full aspect-[4/3] shrink-0 relative overflow-hidden bg-slate-100 dark:bg-slate-800/80 border-l border-slate-100 dark:border-slate-800/60">
+            <img src="{{ asset('images/search/search-gorontalo.png') }}" alt="Suku Gayo" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300" onerror="this.src='https://placehold.co/400x300/4f46e5/ffffff?text=Gorontalo'">
+          </div>
+        </div>
+
         <!-- 7. Gorontalo (Aksen Ungu) -->
         <div onclick="appendSearchTerm('Gorontalo')" class="cursor-pointer group h-16 sm:h-[72px] max-h-[74px] rounded-2xl overflow-hidden shadow-sm hover:shadow-lg hover:scale-[1.03] border border-slate-200/90 dark:border-slate-800 bg-white/95 dark:bg-[#1a212b] hover:bg-amber-400 dark:hover:bg-amber-400 border-l-4 border-l-ungu-2 transition-all duration-200 flex items-stretch">
           <div class="flex-1 px-3.5 py-2 flex flex-col justify-center min-w-0 select-none">
@@ -631,6 +645,18 @@
           </div>
           <div class="h-full aspect-[4/3] shrink-0 relative overflow-hidden bg-slate-100 dark:bg-slate-800/80 border-l border-slate-100 dark:border-slate-800/60">
             <img src="{{ asset('images/search/search-melayu.png') }}" alt="Suku Melayu" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300" onerror="this.src='https://placehold.co/400x300/15803d/ffffff?text=Melayu'">
+          </div>
+        </div>
+
+        <div onclick="appendSearchTerm('Minahasa')" class="cursor-pointer group h-16 sm:h-[72px] max-h-[74px] rounded-2xl overflow-hidden shadow-sm hover:shadow-lg hover:scale-[1.03] border border-slate-200/90 dark:border-slate-800 bg-white/95 dark:bg-[#1a212b] hover:bg-amber-400 dark:hover:bg-amber-400 border-l-4 border-l-merah-3 transition-all duration-200 flex items-stretch">
+          <div class="flex-1 px-3.5 py-2 flex flex-col justify-center min-w-0 select-none">
+            <div class="w-10 h-5 flex items-center mb-1">
+              <img src="{{ asset('images/icons/minang.svg') }}" alt="Ikon Minahasa" class="w-10 h-5 object-contain object-left">
+            </div>
+            <h4 class="text-base sm:text-lg font-black tracking-tight leading-none text-slate-800 dark:text-slate-100 group-hover:text-slate-950 transition-colors truncate">Minahasa</h4>
+          </div>
+          <div class="h-full aspect-[4/3] shrink-0 relative overflow-hidden bg-slate-100 dark:bg-slate-800/80 border-l border-slate-100 dark:border-slate-800/60">
+            <img src="{{ asset('images/search/search-minang.png') }}" alt="Suku Minahasa" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300" onerror="this.src='https://placehold.co/400x300/9f1239/ffffff?text=Minang'">
           </div>
         </div>
 

@@ -15,6 +15,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('images/favicon/apple-touch-icon.png') }}">
     </head>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
+    @stack('scripts')
 <body>
     <x-navbar />
   <x-search-modal />

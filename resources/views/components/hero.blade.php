@@ -32,9 +32,9 @@
 
     <!-- 2. Headline Motto Utama -->
     <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight leading-tight mb-6 drop-shadow-[0_4px_16px_rgba(0,0,0,0.8)]">
-      Menyatukan Warisan, <br>
+      Budaya Pengenal Kita, <br>
       <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-teal-300 to-amber-300">
-        Satu Jiwa Serumpun
+        Sejarah Pemersatu Kita
       </span>
     </h1>
 

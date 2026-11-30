@@ -244,7 +244,7 @@ function applyRiwayatData(index) {
 
     // Muat bendera / lambang dari file SVG eksternal
     if (flagBox && flagImg) {
-  flagBox.className = `absolute top-5 left-5 sm:top-6 sm:left-7 z-10 w-20 sm:w-24 aspect-[4/3] rounded-xl overflow-hidden shadow-xl border border-white/25 dark:border-[#1b212a]/20 transition-all duration-300 bg-[#1b212a]/90 flex items-center justify-center ${
+  flagBox.className = `absolute top-5 left-5 sm:top-6 sm:left-7 z-10 w-20 sm:w-24 aspect-[4/3] rounded-2xl overflow-hidden shadow-xl border border-white/25 dark:border-[#1b212a]/20 transition-all duration-300 bg-[#1b212a]/90 flex items-center justify-center ${
     data.isEmblem ? 'p-1.5' : ''
   }`;
 
@@ -652,7 +652,7 @@ const daftarBudayaWarisan = [
     cardBg: "var(--color-kuning-1)",
     accentBorder: "color-mix(in srgb, var(--color-serumpun-yellow) 32%, transparent)",
     silhouetteColor: "var(--color-serumpun-yellow)",
-    fotoEditorial: "https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=800&q=85",
+    fotoEditorial: "https://ik.imagekit.io/ibnamril/keris-jawa.webp",
     fotoAlt: "Busana Adat Nusantara dengan Keris",
     bendera: [
       { nama: "Malaysia", url: "/images/flags/countries/malaysia.svg" },
@@ -665,8 +665,7 @@ const daftarBudayaWarisan = [
     deskripsi: "Senjata tikam berluk asimetris dengan pamor tempaan logam yang menjadi lambang kehormatan, kedaulatan, dan jati diri kesatria di seluruh dunia Melayu-Nusantara sejak era klasik.",
     displayUrl: "/images/icons/culture/keris.svg",
     silhouetteUrl: "/images/icons/history/keris_melayu.svg",
-    wilayahMenyala: ["semenanjung", "sumatra", "jawa", "nusa-tenggara", "borneo", "sulawesi"],
-    wilayahKeterangan: "Semenanjung, Sumatra, Jawa, Nusa Tenggara, Borneo & Sulawesi"
+    wilayahMenyala: ["semenanjung", "sumatra", "jawa", "nusa-tenggara", "borneo", "sulawesi"]
   },
   {
     id: "songket",
@@ -676,7 +675,7 @@ const daftarBudayaWarisan = [
     cardBg: "var(--color-hijau-1)",
     accentBorder: "color-mix(in srgb, var(--color-hijau-4) 35%, transparent)",
     silhouetteColor: "var(--color-hijau-4)",
-    fotoEditorial: "/images/editorial/songket-melayu.jpg",
+    fotoEditorial: "https://ik.imagekit.io/ibnamril/songket-melayu.webp",
     fotoAlt: "Kain Tenun Songket Benang Emas",
     bendera: [
       { nama: "Malaysia", url: "/images/flags/countries/malaysia.svg" },
@@ -685,12 +684,11 @@ const daftarBudayaWarisan = [
       { nama: "Singapura", url: "/images/flags/countries/singapor.svg" },
       { nama: "Patani", url: "/images/flags/countries/patani.svg" },
     ],
-    suku: ["Melayu", "Minangkabau", "Aceh", "Palembang", "Sasak"],
+    suku: ["Melayu", "Minangkabau", "Aceh"],
     deskripsi: "Kain tenun mewah warisan istana pesisir yang ditenun menggunakan benang emas dan perak dengan ragam hias pucuk rebung, bunga tanjung, serta tampuk manggis.",
     displayUrl: "/images/icons/culture/songket.svg",
     silhouetteUrl: "/images/icons/history/songket.svg",
-    wilayahMenyala: ["semenanjung", "sumatra", "borneo"],
-    wilayahKeterangan: "Semenanjung Melayu, Sumatra & Borneo"
+    wilayahMenyala: ["semenanjung", "sumatra", "borneo"]
   },
   {
     id: "wayang-kulit",
@@ -707,12 +705,11 @@ const daftarBudayaWarisan = [
       { nama: "Malaysia", url: "/images/flags/countries/malaysia.svg" },
       { nama: "Singapura", url: "/images/flags/countries/patani.svg" }
     ],
-    suku: ["Jawa", "Sunda", "Bali", "Melayu Kelantan", "Banjar"],
+    suku: ["Jawa", "Bali", "Melayu", "Banjar"],
     deskripsi: "Seni teater bayang-bayang bernilai falsafah tinggi yang memadukan seni tatahan kulit, gamelan, dan hikayat kepahlawanan dari Jawa, Bali, hingga pesisir Kelantan.",
-    displayUrl: "/images/icons/culture/wayang-kulit.svg",
+    displayUrl: "https://ik.imagekit.io/ibnamril/wayang-kulit-info?updatedAt=1796005761394",
     silhouetteUrl: "/images/silhouettes/culture/wayang-kulit.svg",
-    wilayahMenyala: ["jawa", "sumatra", "semenanjung", "borneo", "nusa-tenggara"],
-    wilayahKeterangan: "Jawa, Bali, Kalimantan, Semenanjung Melayu"
+    wilayahMenyala: ["jawa", "sumatra", "semenanjung", "borneo", "nusa-tenggara"]
   },
 ];
 
@@ -933,7 +930,7 @@ function initBudayaSection() {
         alt="Bendera ${b.nama}"
         title="${b.nama}"
         loading="lazy"
-        class="w-10 h-[30px] object-fill rounded-[3px] shadow-sm border border-white/25 shrink-0 bg-serumpun-dark/40"
+        class="w-10 h-[30px] object-fill rounded-lg shadow-sm border border-white/25 shrink-0 bg-serumpun-dark/40"
       >
     `).join('');
 
@@ -1007,19 +1004,20 @@ function initBudayaSection() {
         </div>
 
         <!-- BAGIAN KANAN (4 Kolom, Terbagi Atas & Bawah): Display Objek + Minimap 2-Layer -->
-        <div class="relative lg:col-span-4 px-6 pb-6 pt-2 lg:p-7 flex flex-col items-center justify-between gap-4 border-t lg:border-t-0 lg:border-l border-white/10 z-10">
-          <!-- Kanan Atas: Display Ilustrasi Objek Budaya (SVG Eksternal) -->
-          <div
-            id="budaya-display-${idx}"
-            class="flex-1 w-full flex items-center justify-center pt-1 text-white"
-          ></div>
+        <div class="relative lg:col-span-4 px-6 pb-6 pt-3 lg:px-6 lg:py-6 flex flex-col items-center justify-between gap-3 border-t lg:border-t-0 lg:border-l border-white/10 z-10">
+          <!-- Kanan Atas: Display Ilustrasi Objek Budaya (Ukuran Proporsional) -->
+          <div class="flex-1 w-full flex items-start justify-center">
+            <img
+              src="${item.displayUrl}"
+              alt="Ilustrasi ${item.judul}"
+              loading="lazy"
+              class="w-full h-44 sm:h-48 lg:h-[205px] max-w-[290px] object-contain drop-shadow-[0_14px_22px_rgba(0,0,0,0.45)] select-none"
+            >
+          </div>
 
           <!-- Kanan Bawah: Minimap Nusantara SVG Eksternal (Layer Menyala & Redup) -->
-          <div class="w-full flex flex-col items-center">
+          <div class="w-full shrink-0 flex flex-col items-center">
             <div id="budaya-minimap-${idx}" class="w-full flex justify-center"></div>
-            <p class="mt-1.5 text-[10px] sm:text-[11px] text-white/70 text-center font-medium tracking-wide">
-              Persebaran: <span class="text-white font-semibold">${item.wilayahKeterangan}</span>
-            </p>
           </div>
         </div>
       </article>
