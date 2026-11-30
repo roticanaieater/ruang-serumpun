@@ -7,11 +7,11 @@ export default defineConfig({
     plugins: [
         laravel({
             input: [
-                'resources/css/app.css',
-                'resources/js/app.js',
-                'resources/js/navbar.js',
-                'resources/js/pages/home.js',
-            ],
+    'resources/css/app.css',
+    'resources/js/app.js',
+    'resources/js/navbar.js',
+    'resources/js/pages/home.js',
+],
             refresh: true,
             fonts: [
                 bunny('Instrument Sans', {
