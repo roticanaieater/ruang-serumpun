@@ -503,7 +503,7 @@ filter: brightness(1);
    SECTION: MARI BERGABUNG
    ========================================================================== */
 .serumpun-parchment {
-    background-color: #f5f2e9;
+    background-color: var(--color-kelabu-5);
     background-image:
         radial-gradient(rgba(27, 36, 45, 0.045) 1px, transparent 0),
         radial-gradient(rgba(161, 99, 0, 0.035) 1px, transparent 0);

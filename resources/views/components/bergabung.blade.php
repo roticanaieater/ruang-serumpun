@@ -1,12 +1,9 @@
 {{-- resources/views/components/bergabung.blade.php --}}
 <section
     id="bergabung"
-    class="serumpun-parchment relative overflow-x-clip border-t border-serumpun-dark/10 pt-20 pb-24 sm:pt-24 sm:pb-28"
+    class="serumpun-parchment relative overflow-x-clip pt-20 pb-24 sm:pt-24 sm:pb-28"
     aria-labelledby="heading-mari-bergabung"
 >
-    {{-- Gradien halus atas --}}
-    <div class="pointer-events-none absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-white/50 to-transparent"></div>
-
     {{-- BARIS ATAS: Judul & Deskripsi Ajakan --}}
     <div class="relative z-10 mx-auto max-w-6xl px-6 sm:px-10">
         <div class="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-12">
@@ -63,8 +60,8 @@
 
     {{-- BARIS BAWAH: CAROUSEL SUKU-SUKU NUSANTARA --}}
     <div class="relative mt-6 w-full pt-28 sm:pt-36">
-        <div class="pointer-events-none absolute inset-y-0 left-0 z-20 w-10 bg-gradient-to-r from-[#f5f2e9] to-transparent sm:w-24"></div>
-        <div class="pointer-events-none absolute inset-y-0 right-0 z-20 w-10 bg-gradient-to-l from-[#f5f2e9] to-transparent sm:w-24"></div>
+        <div class="pointer-events-none absolute inset-y-0 left-0 z-20 w-10 bg-gradient-to-r from-kelabu-5 to-transparent dark:from-serumpun-dark dark:to-transparent sm:w-24"></div>
+        <div class="pointer-events-none absolute inset-y-0 right-0 z-20 w-10 bg-gradient-to-l from-kelabu-5 to-transparent dark:from-serumpun-dark dark:to-transparent sm:w-24"></div>
 
         <div id="tribesMarqueeTrack" class="marquee-track items-end gap-7 px-4 sm:gap-10">
             {{-- Dirender otomatis oleh bergabung.js --}}

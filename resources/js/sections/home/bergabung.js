@@ -160,9 +160,6 @@ function createTribeCardHTML(tribe, index) {
             </div>
 
             <div class="pointer-events-none absolute inset-x-3 bottom-2.5 z-20 flex items-center justify-between">
-                <span class="rounded bg-black/35 px-2 py-0.5 text-[10px] font-bold tracking-[0.14em] text-white/95 uppercase backdrop-blur-[2px]">
-                    ${tribe.name}
-                </span>
                 ${
                     tribe.isPlaceholder
                         ? '<span class="rounded bg-serumpun-yellow/90 px-1.5 py-0.5 text-[9px] font-bold text-serumpun-dark">Slot Aset</span>'
@@ -175,7 +172,7 @@ function createTribeCardHTML(tribe, index) {
 
 export function initMariBergabung() {
     const marqueeTrack = document.getElementById('tribesMarqueeTrack');
-    const sectionEl = document.getElementById('mari-bergabung');
+    const sectionEl = document.getElementById('bergabung');
 
     if (marqueeTrack && sectionEl) {
         const duplicatedTribes = [...TRIBE_CARDS, ...TRIBE_CARDS];
