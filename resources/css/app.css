@@ -92,6 +92,10 @@ html {
   scroll-behavior: smooth;
 }
 
+::selection {
+  background-color: var(--color-serumpun-yellow);
+  color: var(--color-serumpun-dark);
+}
 
 #main-navbar {
   transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
@@ -557,4 +561,23 @@ filter: brightness(1);
     filter: grayscale(100%) contrast(1.25);
     opacity: 0.22;
     transition: opacity 0.3s ease;
+}
+
+/* resources/css/app.css */
+.serumpun-canvas {
+  background-color: #fcfbf8;
+  background-image: radial-gradient(rgba(27, 36, 45, 0.03) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.gallery-slide {
+  opacity: 0;
+  transform: scale(1.04);
+  transition: opacity 1.15s cubic-bezier(0.22, 1, 0.36, 1), transform 7s ease-out;
+  pointer-events: none;
+}
+
+.gallery-slide.is-active {
+  opacity: 1;
+  transform: scale(1);
 }

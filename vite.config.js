@@ -11,6 +11,7 @@ export default defineConfig({
     'resources/js/app.js',
     'resources/js/navbar.js',
     'resources/js/pages/home.js',
+    'resources/js/pages/auth.js',
 ],
             refresh: true,
             fonts: [

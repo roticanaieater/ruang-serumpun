@@ -33,22 +33,15 @@
                 </p>
 
                 <div class="mt-7 flex flex-wrap items-center gap-4">
-                    <button
-                        id="openJoinModalBtn"
-                        type="button"
-                        class="group inline-flex items-center gap-3 rounded-full bg-serumpun-dark px-8 py-3.5 text-sm font-bold tracking-wide text-white shadow-lg shadow-serumpun-dark/15 transition-all duration-300 hover:-translate-y-0.5 hover:bg-serumpun-middark focus:outline-none focus:ring-4 focus:ring-serumpun-yellow/60 sm:px-10 sm:text-base"
-                    >
-                        <span>Bergabung sekarang</span>
-                        <span class="flex h-6 w-6 items-center justify-center rounded-full bg-serumpun-yellow text-serumpun-dark transition-transform duration-300 group-hover:translate-x-1">
-                            <svg class="h-3.5 w-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-                                <path
-                                    fill-rule="evenodd"
-                                    d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z"
-                                    clip-rule="evenodd"
-                                />
-                            </svg>
-                        </span>
-                    </button>
+                    <a
+  href="{{ route('register') }}"
+  class="group inline-flex items-center gap-3 rounded-full bg-serumpun-dark px-7 py-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-serumpun-middark"
+>
+  <span>Bergabung sekarang</span>
+  <span class="flex h-6 w-6 items-center justify-center rounded-full bg-serumpun-yellow text-serumpun-dark transition-transform group-hover:translate-x-1">
+    →
+  </span>
+</a>
 
                     <span class="text-xs font-medium text-kelabu-2">
                         Gratis &bull; Terbuka untuk seluruh pencinta sejarah &amp; budaya Nusantara
@@ -68,92 +61,3 @@
         </div>
     </div>
 </section>
-
-{{-- MODAL PENDAFTARAN ANGGOTA --}}
-<div
-    id="joinModal"
-    class="fixed inset-0 z-50 hidden items-center justify-center bg-serumpun-dark/70 p-4 backdrop-blur-sm"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="modalTitle"
->
-    <div class="relative w-full max-w-md rounded-2xl border border-serumpun-middark/20 bg-serumpun-parchment p-6 shadow-2xl sm:p-8">
-        <button
-            id="closeJoinModalBtn"
-            type="button"
-            class="absolute top-4 right-4 flex h-9 w-9 items-center justify-center rounded-full bg-serumpun-dark/10 text-serumpun-dark transition hover:bg-serumpun-dark hover:text-white"
-            aria-label="Tutup jendela"
-        >
-            ✕
-        </button>
-
-        <span class="inline-block rounded bg-serumpun-yellow px-2.5 py-0.5 text-[11px] font-bold tracking-wider text-serumpun-dark uppercase">
-            Keanggotaan Serumpun
-        </span>
-        <h3 id="modalTitle" class="mt-2 font-serif text-2xl font-bold text-serumpun-dark">
-            Jadi Bagian dari Keluarga Serumpun
-        </h3>
-        <p class="mt-1.5 text-sm text-kelabu-2">
-            Isi data singkat di bawah ini untuk terhubung dengan ruang diskusi budaya, sejarah, dan bahasa Nusantara.
-        </p>
-
-        <form id="joinForm" class="mt-5 space-y-4">
-            @csrf
-            <div>
-                <label for="memberName" class="block text-xs font-bold tracking-wide text-serumpun-dark uppercase">
-                    Nama Panggilan
-                </label>
-                <input
-                    id="memberName"
-                    name="name"
-                    type="text"
-                    required
-                    placeholder="Contoh: Raden / Siti / Wayan"
-                    class="mt-1.5 w-full rounded-xl border border-kelabu-4/60 bg-white px-4 py-2.5 text-sm text-serumpun-dark focus:border-serumpun-dark focus:outline-none"
-                />
-            </div>
-
-            <div>
-                <label for="memberOrigin" class="block text-xs font-bold tracking-wide text-serumpun-dark uppercase">
-                    Asal Daerah / Latar Budaya
-                </label>
-                <input
-                    id="memberOrigin"
-                    name="origin"
-                    type="text"
-                    required
-                    placeholder="Contoh: Pontianak / Padang / Johor / Yogyakarta"
-                    class="mt-1.5 w-full rounded-xl border border-kelabu-4/60 bg-white px-4 py-2.5 text-sm text-serumpun-dark focus:border-serumpun-dark focus:outline-none"
-                />
-            </div>
-
-            <div>
-                <label for="memberContact" class="block text-xs font-bold tracking-wide text-serumpun-dark uppercase">
-                    Email atau Username Instagram
-                </label>
-                <input
-                    id="memberContact"
-                    name="contact"
-                    type="text"
-                    required
-                    placeholder="nama@email.com atau @username"
-                    class="mt-1.5 w-full rounded-xl border border-kelabu-4/60 bg-white px-4 py-2.5 text-sm text-serumpun-dark focus:border-serumpun-dark focus:outline-none"
-                />
-            </div>
-
-            <button
-                type="submit"
-                class="w-full rounded-full bg-serumpun-dark py-3 text-sm font-bold text-serumpun-yellow transition hover:bg-serumpun-middark"
-            >
-                Kirim Pendaftaran Anggota
-            </button>
-        </form>
-
-        <div id="joinSuccessBox" class="mt-4 hidden rounded-xl border border-hijau-2/40 bg-hijau-5/50 p-4 text-sm text-serumpun-dark">
-            <p class="font-bold text-hijau-1">Salam Serumpun! Pendaftaran diterima.</p>
-            <p class="mt-1 text-xs text-serumpun-middark">
-                Terima kasih telah bergabung menjadi duta pengikat tali persaudaraan Nusantara.
-            </p>
-        </div>
-    </div>
-</div>

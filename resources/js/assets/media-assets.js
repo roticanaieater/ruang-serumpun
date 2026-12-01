@@ -1,4 +1,9 @@
 // resources/js/assets/media-assets.js
+export const BRAND_ASSETS = {
+    logoWhite: '/images/logo/logo-white.png',
+    logoBlack: '/images/logo/logo-black.png',
+};
+
 export const HERO_BG_ASSETS = [
     '/images/background/bg-serumpun.png',
     'https://upload.wikimedia.org/wikipedia/commons/d/da/Istana_Maimoon_Medan.jpg',
@@ -15,6 +20,18 @@ export const LANDSCAPE_ASSETS = {
         'https://images.unsplash.com/photo-1747378115927-2bcf9951d3d2?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
     prambanan:
         'https://images.unsplash.com/photo-1578469550956-0e16b69c6a3d?q=80&w=1106&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+    muziumMelaka:
+        'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Muzium_Budaya_Melaka.jpg/960px-Muzium_Budaya_Melaka.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20190118011102',
+    rumahGadangDua: 'https://images.unsplash.com/photo-1685704112033-d0cf58067237?q=80&w=1200&auto=format&fit=crop',
+    wastraBatik: 'https://images.unsplash.com/photo-1604999333679-b86d54738315?q=80&w=1200&auto=format&fit=crop',
+    tongkonanToraja: 'https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?q=80&w=1200&auto=format&fit=crop',
+    perahuPinisi: 'https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1200&auto=format&fit=crop',
+    candiBorobudur: 'https://images.unsplash.com/photo-1596402184320-417e7178b2cd?q=80&w=1200&auto=format&fit=crop',
+    masjidBaiturrahman: 'https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?q=80&w=1200&auto=format&fit=crop',
+    puraUlunDanu: 'https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1200&auto=format&fit=crop',
+    gamelanKarawitan: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=1200&auto=format&fit=crop',
+    candiPrambanan: 'https://images.unsplash.com/photo-1578469550956-0e16b69c6a3d?q=80&w=1200&auto=format&fit=crop',
+    kepulauanMaluku: 'https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?q=80&w=1200&auto=format&fit=crop',
 };
 
 export const TRIBE_CHARACTER_ASSETS = {

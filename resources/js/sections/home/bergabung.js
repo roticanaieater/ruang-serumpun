@@ -8,7 +8,7 @@ const TRIBE_CARDS = [
         region: 'Selat Melaka & Sumatra',
         boxBgClass: 'bg-biru-1',
         boxHeight: 'h-[268px] sm:h-[296px]',
-        rumahAdatImgUrl: LANDSCAPE_ASSETS.rumahGadangSatu,
+        rumahAdatImgUrl: LANDSCAPE_ASSETS.muziumMelaka,
         rumahAdatPosition: 'object-center',
         imgUrl: TRIBE_CHARACTER_ASSETS.melayuWave,
         shotType: 'full-body',
