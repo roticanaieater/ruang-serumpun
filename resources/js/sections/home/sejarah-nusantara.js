@@ -254,7 +254,7 @@ const timelineEvents = [
         title: 'Hubungan Sriwijaya & Kedah',
         summary:
             'Kemaharajaan Sriwijaya yang berpusat di Sumatra menjalin integrasi erat dengan Kedah Tua di Semenanjung Tanah Melayu sebagai gerbang utama pelayaran lintas samudra.',
-        iconUrl: '/images/icons/timeline/sriwijaya-kedah.svg',
+        iconUrl: '/images/icons/history/arcaSriwijaya.svg',
     },
     {
         id: 2,
@@ -263,7 +263,7 @@ const timelineEvents = [
         title: 'Mia Patalima dari Johor Mendirikan Kerajaan Buton',
         summary:
             'Rombongan perantau Melayu dari Johor (Mia Patalima) berlayar ke timur dan berperan penting dalam peletakan dasar berdirinya Kerajaan Buton bersama Ratu Wa Kaa Kaa.',
-        iconUrl: '/images/icons/timeline/johor-buton.svg',
+        iconUrl: '/images/minimaps/butonSultanateSimplified.svg',
     },
     {
         id: 3,

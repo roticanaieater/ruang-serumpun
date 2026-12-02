@@ -4,6 +4,7 @@
     <x-hero />
     <x-sejarah />
     <x-budaya />
+    <x-falsafah />
     <x-bergabung />
 @endsection
 

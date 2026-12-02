@@ -31,6 +31,8 @@ export const LANDSCAPE_ASSETS = {
     candiPrambanan: 'https://images.unsplash.com/photo-1578469550956-0e16b69c6a3d?q=80&w=1200&auto=format&fit=crop',
     padarNtt: 'https://images.unsplash.com/photo-1656384657328-a8cfda756ede?q=80&w=1133&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
     masjidOmarBrunei: 'https://images.unsplash.com/photo-1705583855040-3c25b4a9eab9?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+    banjarmasin: 'https://images.unsplash.com/photo-1655283687311-f90476583284?q=80&w=627&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+    rumahBugis: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Traditional_house_Bugis_Makassar.JPG/960px-Traditional_house_Bugis_Makassar.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20120320070956',
 };
 
 export const CULTURE_ASSETS = {
@@ -38,6 +40,7 @@ export const CULTURE_ASSETS = {
     hudoqDayak: 'https://images.unsplash.com/photo-1735301709065-d0e8fc055baa?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
     wauKelantan: 'https://images.unsplash.com/photo-1661259550120-b8d3c6615977?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
     wayangGolek: 'https://images.unsplash.com/photo-1777389933919-d4bf210e9a7c?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+    ulosAngkola: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Ulos_paroppa_angkola.jpg/330px-Ulos_paroppa_angkola.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20210425071103',
 };
 
 export const LANDSCAPE_CREDITS = {
@@ -71,4 +74,6 @@ export const TRIBE_CHARACTER_ASSETS = {
     jawaWave: 'https://ik.imagekit.io/ibnamril/jawa-wave.png',
     kadazanWave: 'https://ik.imagekit.io/ibnamril/kadazan-wave.png',
     angkolaWave: 'https://ik.imagekit.io/ibnamril/angkola-wave.png',
+    banjarWave: 'https://ik.imagekit.io/ibnamril/banjar-wave.png',
+    bugisWave: 'https://ik.imagekit.io/ibnamril/bugis-wave.png',
 };
