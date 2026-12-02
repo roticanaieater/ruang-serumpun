@@ -23,15 +23,45 @@ export const LANDSCAPE_ASSETS = {
     muziumMelaka:
         'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Muzium_Budaya_Melaka.jpg/960px-Muzium_Budaya_Melaka.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20190118011102',
     rumahGadangDua: 'https://images.unsplash.com/photo-1685704112033-d0cf58067237?q=80&w=1200&auto=format&fit=crop',
-    wastraBatik: 'https://images.unsplash.com/photo-1604999333679-b86d54738315?q=80&w=1200&auto=format&fit=crop',
-    tongkonanToraja: 'https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?q=80&w=1200&auto=format&fit=crop',
-    perahuPinisi: 'https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?q=80&w=1200&auto=format&fit=crop',
+    tongkonanToraja: 'https://images.unsplash.com/photo-1727672100642-c8e8dfa7dca3?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
     candiBorobudur: 'https://images.unsplash.com/photo-1596402184320-417e7178b2cd?q=80&w=1200&auto=format&fit=crop',
-    masjidBaiturrahman: 'https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?q=80&w=1200&auto=format&fit=crop',
-    puraUlunDanu: 'https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1200&auto=format&fit=crop',
+    masjidBaiturrahman: 'https://images.unsplash.com/photo-1591017683260-655b616bfb17?q=80&w=1700&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+    puraUlunDanu: 'https://images.unsplash.com/photo-1683616531621-391e71862cc8?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
     gamelanKarawitan: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=1200&auto=format&fit=crop',
     candiPrambanan: 'https://images.unsplash.com/photo-1578469550956-0e16b69c6a3d?q=80&w=1200&auto=format&fit=crop',
-    kepulauanMaluku: 'https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?q=80&w=1200&auto=format&fit=crop',
+    padarNtt: 'https://images.unsplash.com/photo-1656384657328-a8cfda756ede?q=80&w=1133&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+    masjidOmarBrunei: 'https://images.unsplash.com/photo-1705583855040-3c25b4a9eab9?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+};
+
+export const CULTURE_ASSETS = {
+    wastraBatik: 'https://images.unsplash.com/photo-1604973104381-870c92f10343?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+    hudoqDayak: 'https://images.unsplash.com/photo-1735301709065-d0e8fc055baa?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+    wauKelantan: 'https://images.unsplash.com/photo-1661259550120-b8d3c6615977?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+    wayangGolek: 'https://images.unsplash.com/photo-1777389933919-d4bf210e9a7c?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+};
+
+export const LANDSCAPE_CREDITS = {
+    rumahGadangSatu: '',
+    gunungKinabaluSatu: '',
+    kuching: '',
+    prambanan: '',
+    muziumMelaka: '',
+    rumahGadangDua: 'Anggri Yulio',
+    tongkonanToraja: 'Fadhil Abhimantra',
+    candiBorobudur: '',
+    masjidBaiturrahman: 'Sangga Rima Roman Selia',
+    puraUlunDanu: 'Dito Prayoga',
+    gamelanKarawitan: '',
+    candiPrambanan: '',
+    padarNtt: 'Santa Barbara',
+    masjidOmarBrunei: 'Jie Yeu Teoh',
+};
+
+export const CULTURE_CREDITS = {
+    wastraBatik: 'Mahmur Marganti',
+    hudoqDayak: 'Fadhil Abhimantra',
+    wauKelantan: 'Kelvin Zyteng',
+    wayangGolek: 'Walyudin',
 };
 
 export const TRIBE_CHARACTER_ASSETS = {

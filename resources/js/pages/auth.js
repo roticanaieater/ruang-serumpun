@@ -1,4 +1,4 @@
-import { LANDSCAPE_ASSETS, BRAND_ASSETS } from '../assets/media-assets.js';
+import { LANDSCAPE_ASSETS, CULTURE_ASSETS, LANDSCAPE_CREDITS, CULTURE_CREDITS, BRAND_ASSETS } from '../assets/media-assets.js';
 
 const brandLogoImg = document.getElementById('brandLogoImg');
 if (brandLogoImg) brandLogoImg.src = BRAND_ASSETS.logoWhite;
@@ -7,52 +7,62 @@ const CULTURAL_GALLERY = [
     {
         title: 'Istana Basa Pagaruyung',
         caption: 'Arsitektur vernakular dengan atap gonjong menjulang, melambangkan filosofi alam takambang jadi guru.',
-        imageUrl: LANDSCAPE_ASSETS.rumahGadangDua, // atau rumahGadangSatu sesuai selera
+        imageUrl: LANDSCAPE_ASSETS.rumahGadangDua,
+        credit: LANDSCAPE_CREDITS.rumahGadangDua,
     },
     {
-        title: 'Wastra Batik & Tenun Klasik',
+        title: 'Wastra Batik',
         caption: 'Setiap guratan motif menyimpan doa, falsafah hidup, dan catatan perjalanan peradaban maritim.',
-        imageUrl: LANDSCAPE_ASSETS.wastraBatik,
+        imageUrl: CULTURE_ASSETS.wastraBatik,
+        credit: CULTURE_CREDITS.wastraBatik,
     },
     {
         title: 'Tongkonan Tanah Toraja',
         caption: 'Rumah leluhur berbentuk perahu yang menghadap ke utara sebagai pusat ikatan kekerabatan rumpun.',
         imageUrl: LANDSCAPE_ASSETS.tongkonanToraja,
+        credit: LANDSCAPE_CREDITS.tongkonanToraja,
     },
     {
-        title: 'Perahu Pinisi Pelaut Bugis-Makassar',
-        caption: 'Warisan teknologi perkapalan layar legendaris yang menyatukan pelabuhan-pelabuhan Selat Melaka hingga Maluku.',
-        imageUrl: LANDSCAPE_ASSETS.perahuPinisi,
+        title: 'Tarian Hudoq Dayak Kalimantan Timur',
+        caption: 'Tari Hudoq adalah tarian topeng ritual tradisional yang digelar untuk memohon kesuburan, perlindungan dari hama, serta rasa syukur atas hasil pertanian.',
+        imageUrl: CULTURE_ASSETS.hudoqDayak,
+        credit: CULTURE_CREDITS.hudoqDayak,
     },
     {
-        title: 'Candi Borobudur & Pahat Relief',
-        caption: 'Monumen batu vulkanik abad ke-8 yang merekam kapal layar bercadik dan kehidupan masyarakat Nusantara kuno.',
-        imageUrl: LANDSCAPE_ASSETS.candiBorobudur,
+        title: 'Masjid Omar Ali Saifuddien',
+        caption: 'Mercu Tanda Brunei dengan arsitektur yang memadukan desain Melayu dengan pengaruh Mughal, serta replika perahu kerajaan.',
+        imageUrl: LANDSCAPE_ASSETS.masjidOmarBrunei,
+        credit: LANDSCAPE_CREDITS.masjidOmarBrunei,
     },
     {
         title: 'Masjid Raya Baiturrahman',
         caption: 'Saksi sejarah kegigihan Kesultanan Aceh Darussalam sebagai poros keilmuan Islam di ujung barat Nusantara.',
         imageUrl: LANDSCAPE_ASSETS.masjidBaiturrahman,
+        credit: LANDSCAPE_CREDITS.masjidBaiturrahman,
     },
     {
         title: 'Pura Ulun Danu Beratan',
         caption: 'Harmoni arsitektur suci dan tata kelola air Subak yang mencerminkan keseimbangan manusia dan alam.',
         imageUrl: LANDSCAPE_ASSETS.puraUlunDanu,
+        credit: LANDSCAPE_CREDITS.puraUlunDanu,
     },
     {
-        title: 'Kesenian Gamelan & Karawitan',
-        caption: 'Alunan nada pelog dan slendro yang merajut kebersamaan rasa melalui harmoni tabuhan.',
-        imageUrl: LANDSCAPE_ASSETS.gamelanKarawitan,
+        title: 'Wau Melayu Kelantan',
+        caption: 'Layang-layang tradisional yang dihiasi dengan motif flora yang kompleks dan berwarna-warni, mencerminkan kehalusan seni dan budaya Melayu Kelantan.',
+        imageUrl: CULTURE_ASSETS.wauKelantan,
+        credit: CULTURE_CREDITS.wauKelantan,
     },
     {
-        title: 'Candi Prambanan & Wiracarita Klasik',
-        caption: 'Mahakarya arsitektur Hindu abad ke-9 yang mewariskan seni pertunjukan dan sastra klasik Nusantara.',
-        imageUrl: LANDSCAPE_ASSETS.candiPrambanan,
+        title: 'Wayang Golek Tatar Sunda',
+        caption: 'Seni pertunjukan teater boneka kayu tradisional yang dikendalikan oleh dalang dengan iringan gamelan dan sinden.',
+        imageUrl: CULTURE_ASSETS.wayangGolek,
+        credit: CULTURE_CREDITS.wayangGolek,
     },
     {
-        title: 'Lanskap Kepulauan Rempah Maluku',
-        caption: 'Poros perdagangan cengkih dan pala dunia yang mempertemukan pelaut dari seluruh penjuru Nusantara.',
-        imageUrl: LANDSCAPE_ASSETS.kepulauanMaluku,
+        title: 'Pulau Padar',
+        caption: 'Ikon utama dan jantung destinasi di Nusa Tenggara Timur sebagai sebuah situs Warisan Dunia UNESCO',
+        imageUrl: LANDSCAPE_ASSETS.padarNtt,
+        credit: LANDSCAPE_CREDITS.padarNtt,
     },
 ];
 
@@ -438,9 +448,12 @@ const NUSANTARA_COUNTRIES = [
 
       // Sinkronkan judul dan caption agar selalu cocok dengan gambar aktif
       const titleEl = document.getElementById('galleryTitle');
-      const captionEl = document.getElementById('galleryCaption');
-      if (titleEl) titleEl.textContent = item.title;
-      if (captionEl) captionEl.textContent = item.caption;
+const captionEl = document.getElementById('galleryCaption');
+const creditEl = document.getElementById('galleryCredit');
+
+if (titleEl) titleEl.textContent = item.title;
+if (captionEl) captionEl.textContent = item.caption;
+if (creditEl) creditEl.textContent = item.credit || '';
     }
 
     /* ==========================================================================
