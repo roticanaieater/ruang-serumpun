@@ -6,7 +6,7 @@
 *A digital platform for discovering, documenting, and preserving the historical, cultural, linguistic, and intellectual heritage of the Nusantara region.*
 
 [![Status](https://img.shields.io/badge/Status-In%20Development-fde401?style=flat-square&labelColor=1b242d)](https://github.com)
-[![Framework](https://img.shields.io/badge/Framework-Laravel-1b242d?style=flat-square)](https://laravel.com)
+[![Framework](https://img.shields.io/badge/Framework-Laravel-F05340?style=flat-square)](https://laravel.com)
 [![Focus](https://img.shields.io/badge/Focus-Nusantara%20Heritage-323a42?style=flat-square)](#overview)
 
 [Overview](#overview) · [Features](#features) · [Technology Stack](#technology-stack) · [Installation](#installation) · [Roadmap](#roadmap) · [Project Vision](#project-vision)
