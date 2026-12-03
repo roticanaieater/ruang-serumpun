@@ -3,11 +3,14 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  /* ==========================================
-     FONTS
-     ========================================== */
-  --font-sans: "Open Sans", system-ui, sans-serif;
-  --font-serif: "Cormorant Garamond", serif;
+  / ==========================================
+FONTS
+========================================== */
+--font-sans: "Open Sans", system-ui, sans-serif;
+--font-serif: "Cormorant Garamond", serif;
+--font-jawi: "Noto Naskh Arabic", serif;
+--font-lontara: "Noto Sans Buginese", sans-serif;
+--font-jawa: "Noto Sans Javanese", sans-serif;
 
   /* ==========================================
      BACKGROUND IMAGE
@@ -504,10 +507,62 @@ filter: brightness(1);
 }
 
 /* ==========================================================================
+   SECTION: FALSAFAH
+   ========================================================================== */
+
+/* Transisi slide + fade lembut untuk konten kutipan saat berganti entitas */
+    .quote-slide-fade {
+      transition: opacity 420ms cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Tekstur bintik kertas arsip yang sangat halus pada header terang */
+    .archival-paper {
+      background-color: #f7f5ef;
+      background-image: radial-gradient(rgba(27, 36, 45, 0.045) 1px, transparent 0);
+      background-size: 20px 20px;
+    }
+
+    /* Efek ukiran garis halus pada SVG topi adat 140x140 */
+    .hat-svg-art {
+      filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.45));
+      will-change: transform, opacity;
+    }
+
+    /* Transisi slide untuk setiap item pada senarai topi adat */
+    .hat-carousel-item {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      will-change: transform, opacity;
+    }
+    .hat-carousel-item.is-animating {
+      transition: transform 480ms cubic-bezier(0.22, 1, 0.36, 1),
+                  opacity 480ms cubic-bezier(0.22, 1, 0.36, 1),
+                  color 350ms ease;
+    }
+
+    /* Animasi slow zoom-in (Ken Burns effect) pada background image */
+    @keyframes bgSlowZoom {
+      0% {
+        transform: scale(1);
+      }
+      100% {
+        transform: scale(1.12);
+      }
+    }
+
+    .bg-zoom-active {
+      animation: bgSlowZoom 11s ease-out forwards;
+      will-change: transform, opacity;
+    }
+
+/* ==========================================================================
    SECTION: MARI BERGABUNG
    ========================================================================== */
 .serumpun-parchment {
     background-color: var(--color-kelabu-5);
+    transition: background-color 0.35s ease;
     background-image:
         radial-gradient(rgba(27, 36, 45, 0.045) 1px, transparent 0),
         radial-gradient(rgba(161, 99, 0, 0.035) 1px, transparent 0);

@@ -1,7 +1,7 @@
 {{-- resources/views/components/bergabung.blade.php --}}
 <section
     id="bergabung"
-    class="serumpun-parchment relative overflow-x-clip pt-20 pb-24 sm:pt-24 sm:pb-28"
+    class="bg-kelabu-5 dark:bg-serumpun-dark relative overflow-x-clip pt-20 pb-24 sm:pt-24 sm:pb-28"
     aria-labelledby="heading-mari-bergabung"
 >
     {{-- BARIS ATAS: Judul & Deskripsi Ajakan --}}
@@ -17,7 +17,7 @@
                 </div>
                 <h2
                     id="heading-mari-bergabung"
-                    class="text-4xl font-black leading-[1.06] tracking-tight text-serumpun-dark sm:text-5xl lg:text-[3.5rem]"
+                    class="text-4xl font-black leading-[1.06] tracking-tight text-serumpun-dark dark:text-white sm:text-5xl lg:text-[3.5rem]"
                 >
                     Mari<br />
                     Bergabung!
@@ -26,19 +26,19 @@
 
             {{-- Kolom Kanan: Deskripsi Ajakan & CTA --}}
             <div class="lg:col-span-7 lg:pt-2">
-                <p class="max-w-xl text-base leading-relaxed text-serumpun-middark sm:text-[1.05rem]">
+                <p class="max-w-xl text-base leading-relaxed text-serumpun-middark dark:text-white sm:text-[1.05rem]">
                     Berpartisipasilah dalam komunitas serumpun Nusantara yang melangkaui batas negara dan daerah. Menjadi anggota serumpun berarti menjadi
-                    <span class="rounded bg-serumpun-yellow/45 px-1.5 py-0.5 font-semibold text-serumpun-dark">duta pengikat tali persaudaraan</span>,
+                    <span class="rounded bg-serumpun-yellow/45 px-1.5 py-0.5 font-semibold text-serumpun-dark dark:text-white">duta pengikat tali persaudaraan</span>,
                     melalui saling kenal antara anggota dan mempelajari berbagai sejarah dan budaya satu sama lain lebih dalam!
                 </p>
 
                 <div class="mt-7 flex flex-wrap items-center gap-4">
                     <a
   href="{{ route('register') }}"
-  class="group inline-flex items-center gap-3 rounded-full bg-serumpun-dark px-7 py-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-serumpun-middark"
+  class="group inline-flex items-center gap-3 rounded-full bg-serumpun-dark dark:bg-serumpun-yellow px-7 py-3.5 text-sm font-bold text-white dark:text-serumpun-dark shadow-lg transition hover:bg-serumpun-middark"
 >
   <span>Bergabung sekarang</span>
-  <span class="flex h-6 w-6 items-center justify-center rounded-full bg-serumpun-yellow text-serumpun-dark transition-transform group-hover:translate-x-1">
+  <span class="flex h-6 w-6 items-center justify-center rounded-full bg-serumpun-yellow text-serumpun-dark dark:text-serumpun-dark transition-transform group-hover:translate-x-1">
     →
   </span>
 </a>

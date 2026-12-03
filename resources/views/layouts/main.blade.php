@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'Ruang Serumpun - Ruang Perdamaian Nusantara')</title>
+    <title>@yield('title', 'Ruang Serumpun')</title>
 
     {{-- Pertahankan tag favicon, Google Fonts, dan Font Awesome yang sudah ada di filemu --}}
     <link rel="preconnect" href="https://fonts.googleapis.com">
