@@ -158,6 +158,18 @@
       </div>
     </div>
 
+    <!-- Info Sumber Gambar / Kredit Fotografer di Pojok Kanan Bawah -->
+    <div
+      id="falsafah-credit-badge"
+      class="absolute bottom-3.5 right-4 sm:bottom-5 sm:right-8 z-20 inline-flex items-center gap-1.5 text-[11px] font-medium tracking-wide text-white/70 transition-opacity duration-300"
+    >
+      <svg class="h-3.5 w-3.5 shrink-0 text-white/80" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z" />
+        <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0z" />
+      </svg>
+      <span id="falsafah-bg-credit">Unsplash</span>
+    </div>
+
     <!-- Garis Progres Tipis Autoplay -->
     <div class="absolute bottom-0 left-0 right-0 z-20 h-[2px] bg-serumpun-middark/40">
       <div

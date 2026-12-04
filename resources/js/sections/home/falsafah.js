@@ -14,7 +14,13 @@
  * - blangkon.svg         (tambahkan file SVG-nya)
  */
 
-import { CULTURE_ASSETS, LANDSCAPE_ASSETS, TRIBE_CHARACTER_ASSETS } from '../../assets/media-assets.js';
+import {
+  CULTURE_ASSETS,
+  LANDSCAPE_ASSETS,
+  TRIBE_CHARACTER_ASSETS,
+  CULTURE_CREDITS,
+  LANDSCAPE_CREDITS,
+} from '../../assets/media-assets.js';
 
 
 const svgMarkupCache = new Map();
@@ -135,8 +141,8 @@ export function initFalsafah() {
       origin: 'Tradisi Kesultanan Melaka',
       shortDesc:
         'Ungkapan yang masyhur dikaitkan dengan Laksamana Hang Tuah ini menegaskan bahwa kelangsungan tamadun dan maruah bangsa Melayu bertumpu pada teguhnya pegangan terhadap nilai keislaman.',
-      bgImage:
-        'https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=1600&q=80',
+      bgImage: LANDSCAPE_ASSETS.shahAlam,
+      bgCredit: LANDSCAPE_CREDITS.shahAlam,
       modalTitle: 'Islam sebagai Teras Jati Diri Kemelayuan',
       essay: [
         'Dalam khazanah persuratan dan ingatan kolektif dunia Melayu, ungkapan ini sering dinisbahkan kepada Laksamana Hang Tuah pada era kegemilangan Kesultanan Melaka. Ia bukan sekadar semboyan heroisme, melainkan kesadaran peradaban.',
@@ -157,6 +163,7 @@ export function initFalsafah() {
       shortDesc:
         'Pepatah agung Aceh yang bermakna hukum syariat dan adat istiadat menyatu laksana zat dengan sifatnya—tidak dapat dipisahkan tanpa merusak hakikat keduanya.',
       bgImage: LANDSCAPE_ASSETS.masjidBaiturrahmanDua,
+      bgCredit: LANDSCAPE_CREDITS.masjidBaiturrahmanDua,
       modalTitle: 'Kesatuan Syariat dan Adat dalam Hadih Maja Aceh',
       essay: [
         'Dalam tatanan sosial Aceh yang dirumuskan sejak masa Sultan Iskandar Muda melalui Qanun Meukuta Alam, kehidupan bermasyarakat ditopang oleh empat pilar: Hukôm (syariat), Adat, Reusam (kebiasaan sosial), dan Qanun.',
@@ -177,6 +184,7 @@ export function initFalsafah() {
       shortDesc:
         'Konsensus luhur masyarakat Minangkabau bahwa segala aturan adat bersandar pada syariat, sementara syariat berpijak pada Al-Qur’an—dan alam terkembang menjadi guru.',
       bgImage: LANDSCAPE_ASSETS.rumahGadangTiga,
+      bgCredit: LANDSCAPE_CREDITS.rumahGadangTiga,
       modalTitle: 'Konsensus Bukik Marapalam & Harmoni Alam-Syarak',
       essay: [
         'Falsafah Adat Basandi Syarak, Syarak Basandi Kitabullah (ABS-SBK) merupakan titik temu bersejarah antara kaum adat dan kaum ulama di Minangkabau yang dikukuhkan dalam Sumpah Satie Bukik Marapalam.',
@@ -188,7 +196,7 @@ export function initFalsafah() {
       id: 'bugis',
       entity: 'Bugis-Makassar',
       hatName: 'Songkok Recca',
-      hatFile: 'songkok-recca.svg',
+      hatFile: 'songko-recca.svg',
       script: 'ᨔᨗᨑᨗ ᨊ ᨄᨌᨙ',
       scriptClass: 'font-lontara',
       scriptDir: 'ltr',
@@ -196,8 +204,8 @@ export function initFalsafah() {
       origin: 'Pangngaderreng • Sulawesi Selatan',
       shortDesc:
         'Dua pilar kemanusiaan masyarakat Bugis-Makassar: Siri’ adalah harga diri dan kehormatan moral yang wajib dijaga, sedangkan Pacce adalah empati mendalam untuk menanggung pedih sesama.',
-      bgImage:
-        'https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1600&q=80',
+      bgImage: LANDSCAPE_ASSETS.masjidMakassar,
+      bgCredit: LANDSCAPE_CREDITS.masjidMakassar,
       modalTitle: 'Siri’ na Pacce: Etika Harga Diri dan Solidaritas Maritim',
       essay: [
         'Bagi pelaut dan masyarakat Bugis-Makassar, Siri’ bukan sekadar rasa malu lahiriah, melainkan martabat kemanusiaan yang membedakan manusia dari makhluk lain. Hilangnya Siri’ berarti hilangnya nilai kehidupan.',
@@ -205,6 +213,7 @@ export function initFalsafah() {
       ],
       source: 'Lontara Latoa & Sistem Nilai Pangngaderreng',
     },
+    /*
     {
       id: 'lampung',
       entity: 'Lampung',
@@ -226,6 +235,7 @@ export function initFalsafah() {
       ],
       source: 'Kitab Kuntara Raja Niti & Adat Istiadat Lampung',
     },
+    */
     {
       id: 'jawa',
       entity: 'Jawa',
@@ -238,8 +248,8 @@ export function initFalsafah() {
       origin: 'Kautamaning Urip • Sastra Piwulang',
       shortDesc:
         'Kewajiban luhur setiap insan untuk senantiasa memperindah, merawat, dan menjaga keselarasan dunia—baik dalam hubungan antarsesama, alam semesta, maupun Sang Pencipta.',
-      bgImage:
-        'https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?auto=format&fit=crop&w=1600&q=80',
+      bgImage: LANDSCAPE_ASSETS.prambananDua,
+      bgCredit: LANDSCAPE_CREDITS.prambananDua,
       modalTitle: 'Memayu Hayuning Bawana: Kosmologi Keselarasan Jawa',
       essay: [
         'Dalam pandangan hidup Jawa, manusia tidak ditempatkan sebagai penakluk alam, melainkan sebagai penjaga harmoni jagad cilik (mikrokosmos) dan jagad gedhe (makrokosmos).',
@@ -261,6 +271,8 @@ export function initFalsafah() {
   // Referensi DOM dengan prefiks falsafah-*
   const bgLayerA = document.getElementById('falsafah-bg-a');
   const bgLayerB = document.getElementById('falsafah-bg-b');
+  const bgCreditBadge = document.getElementById('falsafah-credit-badge');
+  const bgCreditEl = document.getElementById('falsafah-bg-credit');
   const hatNavTrack = document.getElementById('falsafah-hat-track');
   const quoteWrapper = document.getElementById('falsafah-quote-wrapper');
   const quoteScript = document.getElementById('falsafah-quote-script');
@@ -413,7 +425,7 @@ export function initFalsafah() {
     });
   }
 
-  function updateBackground(bgUrl) {
+  function updateBackground(bgUrl, bgCredit = '') {
     if (!bgLayerA || !bgLayerB) return;
 
     const incomingLayer = activeBgLayer === 'a' ? bgLayerB : bgLayerA;
@@ -431,6 +443,17 @@ export function initFalsafah() {
     outgoingLayer.classList.add('opacity-0');
 
     activeBgLayer = activeBgLayer === 'a' ? 'b' : 'a';
+
+    // Perbarui informasi sumber gambar di pojok kanan bawah
+    if (bgCreditEl && bgCreditBadge) {
+      if (bgCredit) {
+        bgCreditEl.textContent = bgCredit;
+        bgCreditBadge.classList.remove('hidden');
+      } else {
+        bgCreditEl.textContent = '';
+        bgCreditBadge.classList.add('hidden');
+      }
+    }
   }
 
   function updateQuoteContent(item, direction = 1) {
@@ -480,7 +503,7 @@ export function initFalsafah() {
     const activeItem = FALSAFAH_DATA[currentIndex];
 
     renderHatNavigation(stepDiff);
-    updateBackground(activeItem.bgImage);
+    updateBackground(activeItem.bgImage, activeItem.bgCredit);
     updateQuoteContent(activeItem, stepDiff);
     resetAutoplayProgress();
   }
@@ -633,6 +656,10 @@ export function initFalsafah() {
   const initialItem = FALSAFAH_DATA[currentIndex];
   if (bgLayerA) {
     bgLayerA.style.backgroundImage = `url('${initialItem.bgImage}')`;
+  }
+  if (bgCreditEl && bgCreditBadge) {
+    bgCreditEl.textContent = initialItem.bgCredit || '';
+    bgCreditBadge.classList.toggle('hidden', !initialItem.bgCredit);
   }
   renderHatNavigation(0);
   startAutoplay();
