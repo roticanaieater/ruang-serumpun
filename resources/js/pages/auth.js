@@ -120,58 +120,198 @@ const NUSANTARA_COUNTRIES = [
 
     // Daftar negara luar Nusantara (Fixed Standardized Names + CDN Flags)
     // Termasuk Thailand secara utuh & Filipina sesuai arahan
-    const GLOBAL_COUNTRIES = [
-      { code: 'au', name: 'Australia' },
-      { code: 'at', name: 'Austria' },
-      { code: 'be', name: 'Belgium' },
-      { code: 'br', name: 'Brazil' },
-      { code: 'kh', name: 'Cambodia' },
-      { code: 'ca', name: 'Canada' },
-      { code: 'cn', name: 'China' },
-      { code: 'dk', name: 'Denmark' },
-      { code: 'eg', name: 'Egypt' },
-      { code: 'fi', name: 'Finland' },
-      { code: 'fr', name: 'France' },
-      { code: 'de', name: 'Germany' },
-      { code: 'hk', name: 'Hong Kong' },
-      { code: 'in', name: 'India' },
-      { code: 'ie', name: 'Ireland' },
-      { code: 'it', name: 'Italy' },
-      { code: 'jp', name: 'Japan' },
-      { code: 'jo', name: 'Jordan' },
-      { code: 'kw', name: 'Kuwait' },
-      { code: 'la', name: 'Laos' },
-      { code: 'mg', name: 'Madagascar' },
-      { code: 'mx', name: 'Mexico' },
-      { code: 'ma', name: 'Morocco' },
-      { code: 'mm', name: 'Myanmar' },
-      { code: 'nl', name: 'Netherlands' },
-      { code: 'nz', name: 'New Zealand' },
-      { code: 'no', name: 'Norway' },
-      { code: 'om', name: 'Oman' },
-      { code: 'pk', name: 'Pakistan' },
-      { code: 'ph', name: 'Philippines' },
-      { code: 'pl', name: 'Poland' },
-      { code: 'pt', name: 'Portugal' },
-      { code: 'qa', name: 'Qatar' },
-      { code: 'ru', name: 'Russia' },
-      { code: 'sa', name: 'Saudi Arabia' },
-      { code: 'za', name: 'South Africa' },
-      { code: 'kr', name: 'South Korea' },
-      { code: 'es', name: 'Spain' },
-      { code: 'lk', name: 'Sri Lanka' },
-      { code: 'sr', name: 'Suriname' },
-      { code: 'se', name: 'Sweden' },
-      { code: 'ch', name: 'Switzerland' },
-      { code: 'tw', name: 'Taiwan' },
-      { code: 'th', name: 'Thailand' },
-      { code: 'tr', name: 'Turkey' },
-      { code: 'ae', name: 'United Arab Emirates' },
-      { code: 'gb', name: 'United Kingdom' },
-      { code: 'us', name: 'United States' },
-      { code: 'vn', name: 'Vietnam' },
-      { code: 'ye', name: 'Yemen' },
-    ];
+    export const GLOBAL_COUNTRIES = [
+  { code: 'af', name: 'Afghanistan' },
+  { code: 'al', name: 'Albania' },
+  { code: 'dz', name: 'Algeria' },
+  { code: 'ad', name: 'Andorra' },
+  { code: 'ao', name: 'Angola' },
+  { code: 'ag', name: 'Antigua and Barbuda' },
+  { code: 'ar', name: 'Argentina' },
+  { code: 'am', name: 'Armenia' },
+  { code: 'au', name: 'Australia' },
+  { code: 'at', name: 'Austria' },
+  { code: 'az', name: 'Azerbaijan' },
+  { code: 'bs', name: 'Bahamas' },
+  { code: 'bh', name: 'Bahrain' },
+  { code: 'bd', name: 'Bangladesh' },
+  { code: 'bb', name: 'Barbados' },
+  { code: 'by', name: 'Belarus' },
+  { code: 'be', name: 'Belgium' },
+  { code: 'bz', name: 'Belize' },
+  { code: 'bj', name: 'Benin' },
+  { code: 'bt', name: 'Bhutan' },
+  { code: 'bo', name: 'Bolivia' },
+  { code: 'ba', name: 'Bosnia and Herzegovina' },
+  { code: 'bw', name: 'Botswana' },
+  { code: 'br', name: 'Brazil' },
+  { code: 'bg', name: 'Bulgaria' },
+  { code: 'bf', name: 'Burkina Faso' },
+  { code: 'bi', name: 'Burundi' },
+  { code: 'cv', name: 'Cabo Verde' },
+  { code: 'kh', name: 'Cambodia' },
+  { code: 'cm', name: 'Cameroon' },
+  { code: 'ca', name: 'Canada' },
+  { code: 'cf', name: 'Central African Republic' },
+  { code: 'td', name: 'Chad' },
+  { code: 'cl', name: 'Chile' },
+  { code: 'cn', name: 'China' },
+  { code: 'co', name: 'Colombia' },
+  { code: 'km', name: 'Comoros' },
+  { code: 'cg', name: 'Congo' },
+  { code: 'cr', name: 'Costa Rica' },
+  { code: 'ci', name: "Côte d'Ivoire" },
+  { code: 'hr', name: 'Croatia' },
+  { code: 'cu', name: 'Cuba' },
+  { code: 'cy', name: 'Cyprus' },
+  { code: 'cz', name: 'Czechia' },
+  { code: 'kp', name: 'Democratic People\'s Republic of Korea' },
+  { code: 'cd', name: 'Democratic Republic of the Congo' },
+  { code: 'dk', name: 'Denmark' },
+  { code: 'dj', name: 'Djibouti' },
+  { code: 'dm', name: 'Dominica' },
+  { code: 'do', name: 'Dominican Republic' },
+  { code: 'ec', name: 'Ecuador' },
+  { code: 'eg', name: 'Egypt' },
+  { code: 'sv', name: 'El Salvador' },
+  { code: 'gq', name: 'Equatorial Guinea' },
+  { code: 'er', name: 'Eritrea' },
+  { code: 'ee', name: 'Estonia' },
+  { code: 'sz', name: 'Eswatini' },
+  { code: 'et', name: 'Ethiopia' },
+  { code: 'fj', name: 'Fiji' },
+  { code: 'fi', name: 'Finland' },
+  { code: 'fr', name: 'France' },
+  { code: 'ga', name: 'Gabon' },
+  { code: 'gm', name: 'Gambia' },
+  { code: 'ge', name: 'Georgia' },
+  { code: 'de', name: 'Germany' },
+  { code: 'gh', name: 'Ghana' },
+  { code: 'gr', name: 'Greece' },
+  { code: 'gd', name: 'Grenada' },
+  { code: 'gt', name: 'Guatemala' },
+  { code: 'gn', name: 'Guinea' },
+  { code: 'gw', name: 'Guinea-Bissau' },
+  { code: 'gy', name: 'Guyana' },
+  { code: 'ht', name: 'Haiti' },
+  { code: 'hk', name: 'Hong Kong' },
+  { code: 'hn', name: 'Honduras' },
+  { code: 'hu', name: 'Hungary' },
+  { code: 'is', name: 'Iceland' },
+  { code: 'in', name: 'India' },
+  { code: 'ir', name: 'Iran' },
+  { code: 'iq', name: 'Iraq' },
+  { code: 'ie', name: 'Ireland' },
+  { code: 'it', name: 'Italy' },
+  { code: 'jm', name: 'Jamaica' },
+  { code: 'jp', name: 'Japan' },
+  { code: 'jo', name: 'Jordan' },
+  { code: 'kz', name: 'Kazakhstan' },
+  { code: 'ke', name: 'Kenya' },
+  { code: 'ki', name: 'Kiribati' },
+  { code: 'kw', name: 'Kuwait' },
+  { code: 'kg', name: 'Kyrgyzstan' },
+  { code: 'la', name: 'Laos' },
+  { code: 'lv', name: 'Latvia' },
+  { code: 'lb', name: 'Lebanon' },
+  { code: 'ls', name: 'Lesotho' },
+  { code: 'lr', name: 'Liberia' },
+  { code: 'ly', name: 'Libya' },
+  { code: 'li', name: 'Liechtenstein' },
+  { code: 'lt', name: 'Lithuania' },
+  { code: 'lu', name: 'Luxembourg' },
+  { code: 'mg', name: 'Madagascar' },
+  { code: 'mw', name: 'Malawi' },
+  { code: 'mv', name: 'Maldives' },
+  { code: 'ml', name: 'Mali' },
+  { code: 'mt', name: 'Malta' },
+  { code: 'mh', name: 'Marshall Islands' },
+  { code: 'mr', name: 'Mauritania' },
+  { code: 'mu', name: 'Mauritius' },
+  { code: 'mx', name: 'Mexico' },
+  { code: 'fm', name: 'Micronesia' },
+  { code: 'md', name: 'Moldova' },
+  { code: 'mc', name: 'Monaco' },
+  { code: 'mn', name: 'Mongolia' },
+  { code: 'me', name: 'Montenegro' },
+  { code: 'ma', name: 'Morocco' },
+  { code: 'mz', name: 'Mozambique' },
+  { code: 'mm', name: 'Myanmar' },
+  { code: 'na', name: 'Namibia' },
+  { code: 'nr', name: 'Nauru' },
+  { code: 'np', name: 'Nepal' },
+  { code: 'nl', name: 'Netherlands' },
+  { code: 'nz', name: 'New Zealand' },
+  { code: 'ni', name: 'Nicaragua' },
+  { code: 'ne', name: 'Niger' },
+  { code: 'ng', name: 'Nigeria' },
+  { code: 'mk', name: 'North Macedonia' },
+  { code: 'no', name: 'Norway' },
+  { code: 'om', name: 'Oman' },
+  { code: 'pk', name: 'Pakistan' },
+  { code: 'pw', name: 'Palau' },
+  { code: 'ps', name: 'Palestine' },
+  { code: 'pa', name: 'Panama' },
+  { code: 'pg', name: 'Papua New Guinea' },
+  { code: 'py', name: 'Paraguay' },
+  { code: 'pe', name: 'Peru' },
+  { code: 'ph', name: 'Philippines' },
+  { code: 'pl', name: 'Poland' },
+  { code: 'pt', name: 'Portugal' },
+  { code: 'qa', name: 'Qatar' },
+  { code: 'kr', name: 'South Korea' },
+  { code: 'ro', name: 'Romania' },
+  { code: 'ru', name: 'Russia' },
+  { code: 'rw', name: 'Rwanda' },
+  { code: 'kn', name: 'Saint Kitts and Nevis' },
+  { code: 'lc', name: 'Saint Lucia' },
+  { code: 'vc', name: 'Saint Vincent and the Grenadines' },
+  { code: 'ws', name: 'Samoa' },
+  { code: 'sm', name: 'San Marino' },
+  { code: 'st', name: 'Sao Tome and Principe' },
+  { code: 'sa', name: 'Saudi Arabia' },
+  { code: 'sn', name: 'Senegal' },
+  { code: 'rs', name: 'Serbia' },
+  { code: 'sc', name: 'Seychelles' },
+  { code: 'sl', name: 'Sierra Leone' },
+  { code: 'sk', name: 'Slovakia' },
+  { code: 'si', name: 'Slovenia' },
+  { code: 'sb', name: 'Solomon Islands' },
+  { code: 'so', name: 'Somalia' },
+  { code: 'za', name: 'South Africa' },
+  { code: 'ss', name: 'South Sudan' },
+  { code: 'es', name: 'Spain' },
+  { code: 'lk', name: 'Sri Lanka' },
+  { code: 'sd', name: 'Sudan' },
+  { code: 'sr', name: 'Suriname' },
+  { code: 'se', name: 'Sweden' },
+  { code: 'ch', name: 'Switzerland' },
+  { code: 'sy', name: 'Syria' },
+  { code: 'tw', name: 'Taiwan' },
+  { code: 'tj', name: 'Tajikistan' },
+  { code: 'tz', name: 'Tanzania' },
+  { code: 'th', name: 'Thailand' },
+  { code: 'tg', name: 'Togo' },
+  { code: 'to', name: 'Tonga' },
+  { code: 'tt', name: 'Trinidad and Tobago' },
+  { code: 'tn', name: 'Tunisia' },
+  { code: 'tr', name: 'Turkey' },
+  { code: 'tm', name: 'Turkmenistan' },
+  { code: 'tv', name: 'Tuvalu' },
+  { code: 'ug', name: 'Uganda' },
+  { code: 'ua', name: 'Ukraine' },
+  { code: 'ae', name: 'United Arab Emirates' },
+  { code: 'gb', name: 'United Kingdom' },
+  { code: 'us', name: 'United States' },
+  { code: 'uy', name: 'Uruguay' },
+  { code: 'uz', name: 'Uzbekistan' },
+  { code: 'vu', name: 'Vanuatu' },
+  { code: 've', name: 'Venezuela' },
+  { code: 'vn', name: 'Vietnam' },
+  { code: 'ye', name: 'Yemen' },
+  { code: 'zm', name: 'Zambia' },
+  { code: 'zw', name: 'Zimbabwe' },
+];
 
     // Daftar Provinsi / Negeri berdasarkan Negara Nusantara
     const PROVINCES_BY_COUNTRY = {
@@ -216,6 +356,40 @@ const NUSANTARA_COUNTRIES = [
       ],
     };
 
+    // Daftar Terstandar Suku-Suku di Nusantara (diurutkan otomatis A-Z)
+    const NUSANTARA_TRIBES = [
+      'Aceh', 'Alas', 'Alor', 'Ambon', 'Anak Dalam', 'Aneuk Jamee', 'Arab-Nusantara', 'Aru', 'Asmat', 'Atoni',
+      'Baduy', 'Bajau', 'Bali', 'Banjar', 'Banten', 'Bantik', 'Batak Angkola', 'Batak Karo', 'Batak Mandailing',
+      'Batak Pakpak', 'Batak Simalungun', 'Batak Toba', 'Bawean', 'Bengkulu', 'Besemah / Pasemah', 'Betawi', 'Bidayuh', 'Bima',
+      'Bolaang Mongondow', 'Bugis', 'Bunak', 'Bungku', 'Buru', 'Buton',
+      'Cia-Cia', 'Cirebon',
+      'Dani', 'Dayak', 'Dayak Bakumpai', 'Dayak Benuaq', 'Dayak Iban', 'Dayak Kayan', 'Dayak Kanayatn', 'Dayak Kenyah',
+      'Dayak Lundayeh', 'Dayak Ma\'anyan', 'Dayak Ngaju', 'Dayak Ot Danum', 'Dayak Punan', 'Dayak Tunjung',
+      'Dompu', 'Dusun',
+      'Ende', 'Enggano',
+      'Fataluku', 'Flores',
+      'Gayo', 'Gorontalo',
+      'Halmahera',
+      'India-Nusantara',
+      'Jawa',
+      'Kadazan-Dusun', 'Kaili', 'Kei', 'Kemak', 'Kerinci', 'Kluet', 'Komering', 'Konjo', 'Kulawi', 'Kutai',
+      'Lamaholot', 'Lampung', 'Lani', 'Lio', 'Luwu',
+      'Madura', 'Makasae', 'Makassar', 'Mamasa', 'Mambai', 'Mandar', 'Manggarai', 'Melayu', 'Melayu Bangka',
+      'Melayu Belitung', 'Melayu Brunei', 'Melayu Deli', 'Melayu Jambi', 'Melayu Kedah', 'Melayu Kelantan',
+      'Melayu Langkat', 'Melayu Pahang', 'Melayu Palembang', 'Melayu Patani', 'Melayu Perak', 'Melayu Pontianak',
+      'Melayu Riau', 'Melayu Sambas', 'Melayu Sarawak', 'Melayu Selangor', 'Melayu Serdang', 'Melayu Setul (Satun)', 'Melayu Singapura',
+      'Melayu Tamiang', 'Melayu Terengganu', 'Mentawai', 'Minahasa', 'Minangkabau', 'Mori', 'Muna', 'Murut',
+      'Nagekeo', 'Ngada', 'Nias',
+      'Ogan', 'Osing',
+      'Pamona', 'Paser', 'Peranakan',
+      'Rejang', 'Rote',
+      'Sabu', 'Samin', 'Sangir', 'Sasak', 'Sekak', 'Semendo', 'Seram', 'Sikka', 'Simeulue', 'Solor',
+      'Suku Laut', 'Sula', 'Sumba', 'Sumbawa', 'Sunda',
+      'Talaud', 'Tanimbar', 'Tengger', 'Ternate', 'Tetun', 'Tidore', 'Tionghoa-Nusantara', 'Tobelo',
+      'Tolaki', 'Tomini', 'Toraja',
+      'Wolio',
+    ].sort((a, b) => a.localeCompare(b, 'id'));
+
     /* ==========================================================================
        3. KAMUS MULTI-BAHASA (INDONESIA, MELAYU, ENGLISH)
        ========================================================================== */
@@ -238,6 +412,13 @@ const NUSANTARA_COUNTRIES = [
         selectProvinceActive: 'Pilih provinsi / negeri...',
         provinceHelper: 'Pilihan provinsi/negeri menyesuaikan negara yang kamu pilih.',
         provinceOptionalHelper: 'Untuk negara di luar Nusantara, pengisian wilayah/state bersifat opsional.',
+        tribeLabel: 'Suku Bangsa',
+tribePlaceholder: 'Ketik nama suku (mis. Minangkabau, Sunda, Melayu Palembang)...',
+tribeAddMorePlaceholder: 'Ketik untuk menambah suku ke-',
+tribeMaxPlaceholder: 'Maksimal 3 suku telah dipilih',
+tribeMultiCheckbox: 'Saya memiliki lebih dari satu keturunan suku (dapat mendata 2–3 suku)',
+tribeHelperText: 'Pilih dari daftar suku Nusantara yang tersedia agar pendataan komunitas seragam.',
+tribeOptionalHelper: 'Untuk negara di luar Nusantara, pengisian suku bersifat opsional.',
         dobPlaceholder: 'Pilih tanggal dari kalender (HH / BB / TTTT)',
         dobPrivacyNote: 'Hanya untuk statistik demografi komunitas dan tidak ditampilkan secara publik.',
         continueBtn: 'Lanjutkan',
@@ -280,6 +461,13 @@ const NUSANTARA_COUNTRIES = [
         selectProvinceActive: 'Pilih negeri / wilayah...',
         provinceHelper: 'Senarai negeri/wilayah bergantung pada negara yang dipilih.',
         provinceOptionalHelper: 'Bagi negara di luar Nusantara, ruangan negeri/wilayah adalah tidak wajib.',
+        tribeLabel: 'Suku Bangsa / Etnik',
+tribePlaceholder: 'Taip nama suku (cth. Minangkabau, Sunda, Melayu Palembang)...',
+tribeAddMorePlaceholder: 'Taip untuk tambah suku ke-',
+tribeMaxPlaceholder: 'Maksimum 3 suku telah dipilih',
+tribeMultiCheckbox: 'Saya mempunyai lebih daripada satu keturunan suku (boleh daftar 2–3 suku)',
+tribeHelperText: 'Pilih daripada senarai suku Nusantara sedia ada supaya data komuniti seragam.',
+tribeOptionalHelper: 'Bagi negara di luar Nusantara, ruangan suku adalah tidak wajib.',
         dobPlaceholder: 'Pilih tarikh daripada kalendar (HH / BB / TTTT)',
         dobPrivacyNote: 'Hanya untuk statistik demografi komuniti dan tidak dipaparkan secara umum.',
         continueBtn: 'Teruskan',
@@ -322,7 +510,14 @@ const NUSANTARA_COUNTRIES = [
         selectProvinceActive: 'Select province / state...',
         provinceHelper: 'Province/state options dynamically adjust to your selected country.',
         provinceOptionalHelper: 'For countries outside Nusantara, state/region is optional.',
-        dobPlaceholder: 'Select date from calendar (DD / MM / YYYY)',
+        tribeLabel: 'Ethnic Group / Suku',
+tribePlaceholder: 'Type ethnic group (e.g. Minangkabau, Sunda, Melayu Palembang)...',
+tribeAddMorePlaceholder: 'Type to add ethnic group #',
+tribeMaxPlaceholder: 'Maximum of 3 ethnic groups selected',
+tribeMultiCheckbox: 'I have mixed ethnic heritage (select 2–3 ethnic groups)',
+tribeHelperText: 'Select from our standardized Nusantara ethnic list to keep community data consistent.',
+tribeOptionalHelper: 'For countries outside Nusantara, ethnic group is optional.',
+dobPlaceholder: 'Select date from calendar (DD / MM / YYYY)',
         dobPrivacyNote: 'Used strictly for community demographics and never displayed publicly.',
         continueBtn: 'Continue',
         backStep1: 'Edit origin details',
@@ -356,6 +551,8 @@ const NUSANTARA_COUNTRIES = [
       selectedNusantaraCountry: null, // objek dari NUSANTARA_COUNTRIES
       selectedGlobalCountry: null,    // objek dari GLOBAL_COUNTRIES jika isOther = true
       selectedProvince: '',
+      selectedTribes: [],             // array string nama suku terstandar (maks 1 atau 3)
+      allowMultiTribe: false,         // status checklist keturunan campuran (2-3 suku)
       dob: null, // { year, month (0-11), day }
       calViewYear: 2000,
       calViewMonth: 0,
@@ -520,7 +717,6 @@ if (creditEl) creditEl.textContent = item.credit || '';
       const provDropdownWrap = document.getElementById('provinceDropdownWrapper');
       const optRegionWrap = document.getElementById('optionalRegionInputWrapper');
       const reqBadge = document.getElementById('provinceRequirementBadge');
-      const helperText = document.getElementById('provinceHelperText');
 
       if (country.isOther) {
         // Munculkan searchable dropdown negara global + ubah wilayah menjadi opsional
@@ -545,7 +741,6 @@ if (creditEl) creditEl.textContent = item.credit || '';
 
         reqBadge.textContent = TRANSLATIONS[lang].requiredBadge;
         reqBadge.className = 'rounded bg-serumpun-yellow/40 px-1.5 py-0.5 text-[10px] font-bold text-serumpun-dark';
-        helperText.textContent = TRANSLATIONS[lang].provinceHelper;
 
         const provBtn = document.getElementById('provinceDropdownBtn');
         provBtn.disabled = false;
@@ -557,6 +752,7 @@ if (creditEl) creditEl.textContent = item.credit || '';
         renderProvinceList('');
       }
 
+      updateTribeRequirementUI();
       renderNusantaraCountryMenu();
     }
 
@@ -653,6 +849,192 @@ if (creditEl) creditEl.textContent = item.credit || '';
           document.getElementById('provinceDropdownMenu').classList.add('hidden');
         });
       });
+    }
+
+    /* ==========================================================================
+       6B. PENCARIAN & AUTOFILL SUKU BANGSA (A-Z, BOLD MATCH, & MULTI-TRIBE)
+       ========================================================================== */
+    function escapeHTML(str) {
+      return str.replace(/[&<>"']/g, (ch) => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#39;',
+      }[ch]));
+    }
+
+    // Menebalkan (bold) hanya bagian teks yang cocok dengan ketikan pengunjung
+    function highlightMatchedText(tribeName, query) {
+      const cleanQuery = query.trim();
+      if (!cleanQuery) {
+        return `<span class="font-normal">${escapeHTML(tribeName)}</span>`;
+      }
+      const escapedQuery = cleanQuery.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const regex = new RegExp(`(${escapedQuery})`, 'gi');
+      const parts = tribeName.split(regex);
+
+      return parts
+        .map((part) => {
+          if (part.toLowerCase() === cleanQuery.toLowerCase()) {
+            return `<strong class="font-extrabold text-serumpun-dark bg-serumpun-yellow/45 rounded-[2px] px-[1px]">${escapeHTML(part)}</strong>`;
+          }
+          return `<span class="font-normal text-serumpun-middark">${escapeHTML(part)}</span>`;
+        })
+        .join('');
+    }
+
+    function updateTribeRequirementUI() {
+      const lang = state.lang;
+      const badge = document.getElementById('tribeRequirementBadge');
+      const helper = document.getElementById('tribeHelperText');
+      const isOptional = Boolean(state.selectedNusantaraCountry?.isOther);
+
+      if (isOptional) {
+        badge.textContent = TRANSLATIONS[lang].optionalBadge;
+        badge.className = 'rounded bg-kelabu-5 px-1.5 py-0.5 text-[10px] font-bold text-kelabu-2';
+        helper.textContent = TRANSLATIONS[lang].tribeOptionalHelper;
+        document.getElementById('tribeError').classList.add('hidden');
+      } else {
+        badge.textContent = TRANSLATIONS[lang].requiredBadge;
+        badge.className = 'rounded bg-serumpun-yellow/40 px-1.5 py-0.5 text-[10px] font-bold text-serumpun-dark';
+        helper.textContent = TRANSLATIONS[lang].tribeHelperText;
+      }
+    }
+
+    function renderSelectedTribes() {
+      const container = document.getElementById('selectedTribesContainer');
+      const input = document.getElementById('tribeSearchInput');
+      const countBadge = document.getElementById('tribeCountBadge');
+      const dict = TRANSLATIONS[state.lang];
+      const maxAllowed = state.allowMultiTribe ? 3 : 1;
+
+      container.innerHTML = state.selectedTribes
+        .map(
+          (tribe, idx) => `
+            <span class="inline-flex items-center gap-1.5 rounded-lg bg-serumpun-dark px-2.5 py-1 text-xs font-semibold text-white shadow-2xs">
+              ${state.allowMultiTribe ? `<span class="text-[10px] font-bold text-serumpun-yellow">${idx + 1}.</span>` : ''}
+              <span>${escapeHTML(tribe)}</span>
+              <button
+                type="button"
+                data-remove-tribe="${escapeHTML(tribe)}"
+                aria-label="Hapus suku ${escapeHTML(tribe)}"
+                class="ml-0.5 flex h-4 w-4 items-center justify-center rounded-full text-white/75 transition hover:bg-white/20 hover:text-serumpun-yellow"
+              >
+                ×
+              </button>
+            </span>
+          `
+        )
+        .join('');
+
+      container.querySelectorAll('[data-remove-tribe]').forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const targetTribe = btn.getAttribute('data-remove-tribe');
+          state.selectedTribes = state.selectedTribes.filter((t) => t !== targetTribe);
+          renderSelectedTribes();
+          input.focus();
+          renderTribeSuggestions(input.value);
+        });
+      });
+
+      // Atur badge counter & placeholder input sesuai jumlah suku terpilih
+      if (state.allowMultiTribe) {
+        countBadge.classList.remove('hidden');
+        countBadge.textContent = `${state.selectedTribes.length}/3`;
+      } else {
+        countBadge.classList.add('hidden');
+      }
+
+      if (state.selectedTribes.length >= maxAllowed) {
+        input.disabled = true;
+        input.value = '';
+        input.placeholder = state.allowMultiTribe ? dict.tribeMaxPlaceholder : '';
+        if (!state.allowMultiTribe) {
+          input.classList.add('hidden');
+        }
+      } else {
+        input.disabled = false;
+        input.classList.remove('hidden');
+        if (state.selectedTribes.length === 0) {
+          input.placeholder = dict.tribePlaceholder;
+        } else {
+          input.placeholder = `${dict.tribeAddMorePlaceholder}${state.selectedTribes.length + 1}...`;
+        }
+      }
+    }
+
+    function renderTribeSuggestions(query = '') {
+      const menu = document.getElementById('tribeAutocompleteMenu');
+      const maxAllowed = state.allowMultiTribe ? 3 : 1;
+
+      if (state.selectedTribes.length >= maxAllowed) {
+        menu.classList.add('hidden');
+        return;
+      }
+
+      const normalizedQuery = query.trim().toLowerCase();
+
+      // Filter substring di seluruh bagian nama suku, lalu wajib urut A -> Z
+      const matches = NUSANTARA_TRIBES.filter((tribe) => {
+        if (state.selectedTribes.includes(tribe)) return false;
+        if (!normalizedQuery) return true;
+        return tribe.toLowerCase().includes(normalizedQuery);
+      }).sort((a, b) => a.localeCompare(b, 'id'));
+
+      if (matches.length === 0) {
+        menu.innerHTML = `
+          <div class="px-3 py-3 text-center text-xs text-kelabu-3">
+            Suku "${escapeHTML(query.trim())}" tidak ditemukan dalam daftar baku Nusantara.
+          </div>
+        `;
+        menu.classList.remove('hidden');
+        return;
+      }
+
+      menu.innerHTML = matches
+        .map(
+          (tribe) => `
+            <button
+              type="button"
+              data-tribe-option="${escapeHTML(tribe)}"
+              class="tribe-option-btn flex w-full items-center justify-between rounded-lg px-3 py-2 text-left text-sm transition hover:bg-serumpun-parchment focus:bg-serumpun-parchment focus:outline-none"
+            >
+              <span>${highlightMatchedText(tribe, query)}</span>
+              <span class="text-[11px] font-medium text-kelabu-3">+ Pilih</span>
+            </button>
+          `
+        )
+        .join('');
+
+      menu.classList.remove('hidden');
+
+      menu.querySelectorAll('.tribe-option-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const chosenTribe = btn.getAttribute('data-tribe-option');
+          selectTribe(chosenTribe);
+        });
+      });
+    }
+
+    function selectTribe(tribeName) {
+      const maxAllowed = state.allowMultiTribe ? 3 : 1;
+      if (state.selectedTribes.includes(tribeName) || state.selectedTribes.length >= maxAllowed) return;
+
+      state.selectedTribes.push(tribeName);
+      const input = document.getElementById('tribeSearchInput');
+      input.value = '';
+      document.getElementById('tribeError').classList.add('hidden');
+
+      renderSelectedTribes();
+
+      if (state.selectedTribes.length < maxAllowed) {
+        input.focus();
+        renderTribeSuggestions('');
+      } else {
+        document.getElementById('tribeAutocompleteMenu').classList.add('hidden');
+      }
     }
 
     /* ==========================================================================
@@ -785,6 +1167,8 @@ if (creditEl) creditEl.textContent = item.credit || '';
 
       renderNusantaraCountryMenu();
       renderCalendarMonthOptions();
+      updateTribeRequirementUI();
+      renderSelectedTribes();
       if (state.dob) updateDobDisplay();
 
       if (state.selectedNusantaraCountry) {
@@ -801,9 +1185,15 @@ if (creditEl) creditEl.textContent = item.credit || '';
        9. INISIALISASI EVENT LISTENERS & VALIDASI FORM
        ========================================================================== */
     document.addEventListener('DOMContentLoaded', () => {
+      const initialMode = document.body.getAttribute('data-initial-mode') || 'register';
+if (initialMode === 'login') {
+  document.getElementById('signupContainer').classList.add('hidden');
+  document.getElementById('loginContainer').classList.remove('hidden');
+}
       initRandomGallery();
       renderNusantaraCountryMenu();
       renderGlobalCountryList('');
+      renderSelectedTribes();
       initDatePicker();
 
       // Tombol Acak Galeri Manual
@@ -815,6 +1205,7 @@ if (creditEl) creditEl.textContent = item.credit || '';
         document.getElementById('nusantaraCountryMenu').classList.add('hidden');
         document.getElementById('globalCountryMenu').classList.add('hidden');
         document.getElementById('provinceDropdownMenu').classList.add('hidden');
+        document.getElementById('tribeAutocompleteMenu').classList.add('hidden');
         document.getElementById('dobCalendarPopover').classList.add('hidden');
       };
 
@@ -830,6 +1221,9 @@ if (creditEl) creditEl.textContent = item.credit || '';
         }
         if (!e.target.closest('#provinceDropdownWrapper')) {
           document.getElementById('provinceDropdownMenu').classList.add('hidden');
+        }
+        if (!e.target.closest('#tribeAutocompleteWrapper')) {
+          document.getElementById('tribeAutocompleteMenu').classList.add('hidden');
         }
         if (!e.target.closest('#dobCalendarWrapper')) {
           document.getElementById('dobCalendarPopover').classList.add('hidden');
@@ -894,6 +1288,50 @@ if (creditEl) creditEl.textContent = item.credit || '';
         renderProvinceList(e.target.value);
       });
 
+      // Pencarian & Autofill Suku Bangsa
+      const tribeInput = document.getElementById('tribeSearchInput');
+      const tribeInputBox = document.getElementById('tribeInputBox');
+
+      tribeInputBox.addEventListener('click', () => {
+        if (!tribeInput.disabled) {
+          tribeInput.focus();
+          renderTribeSuggestions(tribeInput.value);
+        }
+      });
+
+      tribeInput.addEventListener('focus', () => {
+        closeAllPopovers();
+        renderTribeSuggestions(tribeInput.value);
+      });
+
+      tribeInput.addEventListener('input', (e) => {
+        renderTribeSuggestions(e.target.value);
+      });
+
+      // Dukungan tombol Enter untuk autofill hasil teratas
+      tribeInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          const firstOption = document.querySelector('#tribeAutocompleteMenu .tribe-option-btn');
+          if (firstOption) {
+            selectTribe(firstOption.getAttribute('data-tribe-option'));
+          }
+        }
+      });
+
+      // Checklist Keturunan 2-3 Suku
+      document.getElementById('multiTribeCheckbox').addEventListener('change', (e) => {
+        state.allowMultiTribe = e.target.checked;
+        if (!state.allowMultiTribe && state.selectedTribes.length > 1) {
+          state.selectedTribes = [state.selectedTribes[0]];
+        }
+        renderSelectedTribes();
+        if (!tribeInput.disabled) {
+          tribeInput.focus();
+          renderTribeSuggestions(tribeInput.value);
+        }
+      });
+
       // Toggle Kalender Tanggal Lahir
       document.getElementById('dobTriggerBtn').addEventListener('click', (e) => {
         e.stopPropagation();
@@ -911,11 +1349,13 @@ if (creditEl) creditEl.textContent = item.credit || '';
         const countryErr = document.getElementById('countryError');
         const otherCountryErr = document.getElementById('otherCountryError');
         const provErr = document.getElementById('provinceError');
+        const tribeErr = document.getElementById('tribeError');
         const dobErr = document.getElementById('dobError');
 
         countryErr.classList.add('hidden');
         otherCountryErr.classList.add('hidden');
         provErr.classList.add('hidden');
+        tribeErr.classList.add('hidden');
         dobErr.classList.add('hidden');
 
         if (!state.selectedNusantaraCountry) {
@@ -932,6 +1372,14 @@ if (creditEl) creditEl.textContent = item.credit || '';
         if (state.selectedNusantaraCountry && !state.selectedNusantaraCountry.isOther && !state.selectedProvince) {
           provErr.textContent = 'Provinsi / Negeri wajib dipilih untuk wilayah Nusantara.';
           provErr.classList.remove('hidden');
+          valid = false;
+        }
+
+        // Suku wajib HANYA untuk negara-negara Nusantara (opsional untuk Lainnya)
+        const isTribeRequired = !state.selectedNusantaraCountry?.isOther;
+        if (isTribeRequired && state.selectedTribes.length === 0) {
+          tribeErr.textContent = 'Silakan pilih minimal 1 suku bangsa dari daftar Nusantara.';
+          tribeErr.classList.remove('hidden');
           valid = false;
         }
 
@@ -952,9 +1400,12 @@ if (creditEl) creditEl.textContent = item.credit || '';
           ? document.getElementById('optionalRegionInput').value.trim()
           : state.selectedProvince;
 
+        const tribesLabel = state.selectedTribes.join(', ');
+
         const summaryPill = document.getElementById('step1SummaryPill');
         summaryPill.innerHTML = `
           <span class="font-bold text-serumpun-dark">📍 ${countryLabel}${regionLabel ? `, ${regionLabel}` : ''}</span>
+          ${tribesLabel ? `<span class="text-kelabu-3">&bull;</span><span class="font-semibold text-serumpun-dark">🌿 ${escapeHTML(tribesLabel)}</span>` : ''}
           <span class="text-kelabu-3">&bull;</span>
           <span class="text-kelabu-2">🎂 ${document.getElementById('dobDisplayValue').textContent}</span>
         `;
