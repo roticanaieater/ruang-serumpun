@@ -8,15 +8,15 @@
             <!-- Icon Badge Logo -->
             <img id="nav-logo-white" src="{{ asset('images/logo/logo-white.png') }}" alt="Logo Serumpun" class="h-10 w-auto object-contain">
             <img id="nav-logo-black" src="{{ asset('images/logo/logo-black.png') }}" alt="Logo Serumpun" class="h-10 w-auto object-contain hidden">
-        </div>
+          </div>
         </a>
 
         <!-- Bagian 2: Kategori Navigasi (Mode Desktop) -->
 <div class="hidden lg:flex items-center space-x-7 font-bold text-sm tracking-wide" id="desktop-navlinks">
-  <a href="#sejarah" class="nav-item-link transition-colors duration-200 text-white hover:text-sky-300 py-1">Sejarah</a>
-  <a href="#budaya" class="nav-item-link transition-colors duration-200 text-white hover:text-sky-300 py-1">Budaya</a>
-  <a href="#bahasa" class="nav-item-link transition-colors duration-200 text-white hover:text-sky-300 py-1">Bahasa</a>
-  <a href="#falsafah" class="nav-item-link transition-colors duration-200 text-white hover:text-sky-300 py-1">Falsafah</a>
+  <a href="#sejarah" class="nav-item-link transition-colors duration-200 text-white hover:text-serumpun-yellow py-1">Sejarah</a>
+  <a href="#budaya" class="nav-item-link transition-colors duration-200 text-white hover:text-serumpun-yellow py-1">Budaya</a>
+  <a href="#bahasa" class="nav-item-link transition-colors duration-200 text-white hover:text-serumpun-yellow py-1">Bahasa</a>
+  <a href="#falsafah" class="nav-item-link transition-colors duration-200 text-white hover:text-serumpun-yellow py-1">Falsafah</a>
 
   <!-- Dropdown Lainnya -->
   <div class="relative group py-1">
@@ -43,8 +43,7 @@
           <i class="fa-solid fa-book-atlas text-sm"></i>
         </div>
         <div>
-          <div class="leading-tight">Bangsapedia</div>
-          <span class="text-[11px] font-normal text-slate-500 dark:text-slate-400">Ensiklopedia rumpun</span>
+          <div class="leading-tight">Bibliografi</div>
         </div>
       </a>
 
@@ -54,7 +53,6 @@
         </div>
         <div>
           <div class="leading-tight">Tokoh</div>
-          <span class="text-[11px] font-normal text-slate-500 dark:text-slate-400">Figur sejarah</span>
         </div>
       </a>
 
@@ -64,13 +62,12 @@
         </div>
         <div>
           <div class="leading-tight">Peta Nusa</div>
-          <span class="text-[11px] font-normal text-slate-500 dark:text-slate-400">Peta & sebaran</span>
         </div>
       </a>
     </div>
   </div>
 
-  <a href="#tentang-kami" class="nav-item-link transition-colors duration-200 text-white hover:text-sky-300 py-1">Tentang Kami</a>
+  <a href="#tentang-kami" class="nav-item-link transition-colors duration-200 text-white hover:text-serumpun-yellow py-1">Tentang Kami</a>
 </div>
 
         <!-- Bagian 3: Miscellaneous (Pilihan Bahasa, Dark Mode, Pencarian, & Hamburger Menu) -->
@@ -128,15 +125,10 @@
   <aside id="mobile-sidebar" class="fixed top-0 right-0 bottom-0 w-80 max-w-[85vw] bg-white dark:bg-[#1b212a] z-50 shadow-2xl flex flex-col justify-between p-6 transform translate-x-full transition-transform duration-300 ease-in-out">
     <div>
       <div class="flex items-center justify-between pb-6 border-b border-slate-200 dark:border-slate-800">
-        <div class="flex items-center gap-2">
-          <div class="w-7 h-7 flex items-center justify-center">
-            <svg viewBox="0 0 40 40" class="w-7 h-7" fill="none">
-              <path d="M14 6L26 6C30.4183 6 34 9.58172 34 14V26C34 30.4183 30.4183 34 26 34L14 34C9.58172 34 6 30.4183 6 26V14C6 9.58172 9.58172 6 14 6Z" stroke="#0ea5e9" stroke-width="4"/>
-              <path d="M12 24L20 16L28 24" stroke="#0284c7" stroke-width="4" stroke-linecap="round"/>
-            </svg>
+        <div class="flex items-center gap-2 transition-transform">
+            <img id="nav-logo-white" src="{{ asset('images/logo/logo-white.png') }}" alt="Logo Serumpun" class="h-10 w-auto object-contain hidden dark:block">
+            <img id="nav-logo-black" src="{{ asset('images/logo/logo-black.png') }}" alt="Logo Serumpun" class="h-10 w-auto object-contain dark:hidden">
           </div>
-          <span class="font-extrabold text-lg tracking-tight text-slate-900 dark:text-white">SERUMPUN</span>
-        </div>
         <button id="close-sidebar-btn" class="w-9 h-9 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:text-red-500">
           <i class="fa-solid fa-xmark text-lg"></i>
         </button>
