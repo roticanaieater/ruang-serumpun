@@ -32,13 +32,13 @@
 
     <!-- Menu Dropdown -->
     <div 
-      class="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 absolute left-1/2 -translate-x-1/2 top-full mt-2 w-56 rounded-2xl bg-white dark:bg-[#1b212a] shadow-xl border border-slate-200/80 dark:border-slate-800 p-2 z-50 transition-all duration-200 transform origin-top pointer-events-none group-hover:pointer-events-auto"
+      class="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 absolute left-1/2 -translate-x-1/2 top-full pt-2 w-56 rounded-2xl bg-white dark:bg-[#1b212a] shadow-xl border border-slate-200/80 dark:border-slate-800 p-2 z-50 transition-all duration-200 transform origin-top pointer-events-none group-hover:pointer-events-auto"
     >
       <div class="px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500">
         Eksplorasi
       </div>
 
-      <a href="#bangsapedia" class="flex items-center gap-3 px-3 py-2 rounded-xl text-sm font-semibold text-slate-800 dark:text-slate-200 hover:bg-sky-50 dark:hover:bg-slate-800 hover:text-sky-600 dark:hover:text-sky-400 transition-colors">
+      <a href="/bibliografi" class="flex items-center gap-3 px-3 py-2 rounded-xl text-sm font-semibold text-slate-800 dark:text-slate-200 hover:bg-sky-50 dark:hover:bg-slate-800 hover:text-sky-600 dark:hover:text-sky-400 transition-colors">
         <div class="w-8 h-8 rounded-lg bg-sky-100 dark:bg-sky-950/60 text-sky-600 dark:text-sky-400 flex items-center justify-center shrink-0">
           <i class="fa-solid fa-book-atlas text-sm"></i>
         </div>
