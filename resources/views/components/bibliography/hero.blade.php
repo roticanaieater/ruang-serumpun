@@ -1,3 +1,5 @@
+@props(['sourceCount' => 0])
+
 <section id="top"
     class="relative min-h-[300px] sm:min-h-[340px] lg:min-h-[390px] pt-[72px] flex items-center justify-center bib-hero-fallback overflow-hidden">
     <!-- Gambar Latar Buku / Perpustakaan (dengan fallback otomatis bila offline) -->
@@ -34,7 +36,9 @@
             class="mt-6 inline-flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-[11px] sm:text-xs text-kelabu-4 tracking-wide">
             <span class="inline-flex items-center gap-1.5">
                 <span class="w-1.5 h-1.5 rounded-full bg-serumpun-yellow"></span>
-                <strong id="hero-total-count" class="text-white font-semibold tabular-nums">0</strong>
+                <strong id="hero-total-count" class="text-white font-semibold tabular-nums">
+                    {{ $sourceCount }}
+                </strong>
                 <span>sumber terdaftar</span>
             </span>
             <span class="opacity-40" aria-hidden="true">•</span>

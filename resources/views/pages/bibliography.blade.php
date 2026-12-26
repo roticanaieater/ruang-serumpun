@@ -3,7 +3,7 @@
 @section('content')
 
 <div class="bibliography-page">
-    <x-bibliography.hero/>
+    <x-bibliography.hero :source-count="$sourceCount"/>
     <div class="lg:hidden">
         {{-- Navigasi alfabet mobile --}}
     </div>
@@ -22,11 +22,11 @@
 
                 {{-- DAFTAR PUSTAKA --}}
                 <div class="min-w-0">
-
-                    <div id="bibliography-groups-container">
-                        {{-- Konten bibliografi akan diintegrasikan di tahap berikutnya --}}
-                    </div>
-
+                    @forelse ($groupedSources as $letter => $sources)
+                        <x-bibliography.source-group :letter="$letter" :sources="$sources"/>
+                    @empty
+                        <p>Belum ada sumber bibliografi.</p>
+                    @endforelse
                 </div>
 
                 {{-- SIDEBAR --}}

@@ -636,3 +636,24 @@ filter: brightness(1);
   opacity: 1;
   transform: scale(1);
 }
+
+/* ==========================================
+   BIBLIOGRAPHY PAGE
+========================================== */
+
+.chicago-hanging {
+  padding-left: 1.75rem;
+  text-indent: -1.75rem;
+}
+
+@media (min-width: 768px) {
+  .chicago-hanging {
+    padding-left: 2.25rem;
+    text-indent: -2.25rem;
+  }
+}
+
+.chicago-hanging a {
+  text-indent: 0;
+}
+

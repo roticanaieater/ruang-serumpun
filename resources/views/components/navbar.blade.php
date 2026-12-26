@@ -3,7 +3,7 @@
       <nav id="main-navbar" class="rounded-full px-5 py-3 flex items-center justify-between transition-all duration-300 bg-transparent border border-transparent">
         
         <!-- Bagian 1: Logo Serumpun -->
-        <a href="#hero" class="flex items-center gap-2.5 group cursor-pointer" aria-label="Beranda Serumpun">
+        <a href="/" class="flex items-center gap-2.5 group cursor-pointer" aria-label="Beranda Serumpun">
           <div class="h-9 flex items-center justify-center transition-transform group-hover:scale-105">
             <!-- Icon Badge Logo -->
             <img id="nav-logo-white" src="{{ asset('images/logo/logo-white.png') }}" alt="Logo Serumpun" class="h-10 w-auto object-contain">
