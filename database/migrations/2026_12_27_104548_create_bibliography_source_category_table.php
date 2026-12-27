@@ -13,7 +13,22 @@ return new class extends Migration
     {
         Schema::create('bibliography_source_category', function (Blueprint $table) {
             $table->id();
+
+            $table->foreignId('source_id')
+                ->constrained('bibliographic_sources')
+                ->cascadeOnDelete();
+
+            $table->foreignId('category_id')
+                ->constrained('bibliographic_categories')
+                ->cascadeOnDelete();
+
+            $table->unsignedSmallInteger('position')->default(1);
+
             $table->timestamps();
+
+            $table->unique(
+                ['source_id', 'category_id', 'bsc_source_category_unique']
+            );
         });
     }
 

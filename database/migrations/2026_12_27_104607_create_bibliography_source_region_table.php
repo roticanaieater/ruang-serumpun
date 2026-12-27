@@ -13,7 +13,23 @@ return new class extends Migration
     {
         Schema::create('bibliography_source_region', function (Blueprint $table) {
             $table->id();
+
+            $table->foreign('source_id')
+                ->constrained('bibliographic_sources')
+                ->cascadeOnDelete();
+
+            $table->foreignId('region_id')
+                ->constrained('regions')
+                ->cascadeOnDelete();
+
+            $table->unsignedSmallInteger('position')->default(1);
+
             $table->timestamps();
+
+            $table->unique(
+                ['source_id', 'region_id'],
+                'bsc_source_region_unique'
+            );
         });
     }
 
