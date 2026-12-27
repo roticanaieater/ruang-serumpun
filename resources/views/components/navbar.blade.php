@@ -140,6 +140,7 @@
         <a href="#bahasa" class="mobile-nav-link text-base font-bold text-slate-800 dark:text-slate-100 py-3 border-b border-slate-100 dark:border-slate-800/80 hover:text-sky-600 dark:hover:text-sky-400">Bahasa</a>
         <a href="#tokoh" class="mobile-nav-link text-base font-bold text-slate-800 dark:text-slate-100 py-3 border-b border-slate-100 dark:border-slate-800/80 hover:text-sky-600 dark:hover:text-sky-400">Tokoh</a>
         <a href="#bangsapedia" class="mobile-nav-link text-base font-bold text-slate-800 dark:text-slate-100 py-3 border-b border-slate-100 dark:border-slate-800/80 hover:text-sky-600 dark:hover:text-sky-400">Bangsapedia</a>
+        <a href="\bibliografi" class="mobile-nav-link text-base font-bold text-slate-800 dark:text-slate-100 py-3 border-b border-slate-100 dark:border-slate-800/80 hover:text-sky-600 dark:hover:text-sky-400">Bibliografi</a>
         <a href="#tentang-kami" class="mobile-nav-link text-base font-bold text-slate-800 dark:text-slate-100 py-3 border-b border-slate-100 dark:border-slate-800/80 hover:text-sky-600 dark:hover:text-sky-400">Tentang Kami</a>
       </nav>
     </div>

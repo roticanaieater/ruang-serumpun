@@ -33,7 +33,7 @@ class ChicagoNotesBibliographyFormatter
             true
         );
 
-        switch ($$type) {
+        switch ($type) {
             case 'journal_article':
                 $parts[] = '“'
                     . $this->ensurePeriod($title)
