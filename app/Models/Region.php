@@ -7,7 +7,8 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
-class Region extends Model{
+class Region extends Model
+{
     protected $fillable = [
         'parent_id',
         'name',
@@ -32,13 +33,15 @@ class Region extends Model{
     }
 
     // wilayah induk
-    public function parent(): BelongsTo{
+    public function parent(): BelongsTo
+    {
         return $this->belongsTo(Region::class, 'parent_id');
     }
 
     // wilayah turunan
-    public function children(): BelongsTo{
-        return $this->belongsTo(Region::class, 'parent_id')
+    public function children(): HasMany
+    {
+        return $this->hasMany(Region::class, 'parent_id')
             ->orderBy('sort_order')
             ->orderBy('name');
     }

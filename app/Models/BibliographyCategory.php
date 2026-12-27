@@ -27,7 +27,7 @@ class BibliographyCategory extends Model{
     public function sources(): BelongsToMany{
         return $this->belongsToMany(
             BibliographicSource::class,
-            'bibliohraphy_source_category',
+            'bibliography_source_category',
             'category_id',
             'source_id'
         )

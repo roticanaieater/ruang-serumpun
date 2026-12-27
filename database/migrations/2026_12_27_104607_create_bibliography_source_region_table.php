@@ -14,10 +14,12 @@ return new class extends Migration
         Schema::create('bibliography_source_region', function (Blueprint $table) {
             $table->id();
 
-            $table->foreign('source_id')
+            // Hubungan ke sumber bibliografi.
+            $table->foreignId('source_id')
                 ->constrained('bibliographic_sources')
                 ->cascadeOnDelete();
 
+            // Hubungan ke wilayah.
             $table->foreignId('region_id')
                 ->constrained('regions')
                 ->cascadeOnDelete();
@@ -26,6 +28,7 @@ return new class extends Migration
 
             $table->timestamps();
 
+            // Satu sumber tidak boleh dihubungkan ke wilayah yang sama dua kali.
             $table->unique(
                 ['source_id', 'region_id'],
                 'bsc_source_region_unique'
