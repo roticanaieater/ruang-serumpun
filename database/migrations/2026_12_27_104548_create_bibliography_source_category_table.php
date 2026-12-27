@@ -18,8 +18,9 @@ return new class extends Migration
                 ->constrained('bibliographic_sources')
                 ->cascadeOnDelete();
 
-            $table->foreignId('category_id')
-                ->constrained('bibliographic_categories')
+            $table->foreign('category_id')
+                ->references('id')
+                ->on('bibliography_categories')
                 ->cascadeOnDelete();
 
             $table->unsignedSmallInteger('position')->default(1);

@@ -31,11 +31,13 @@ return new class extends Migration
             $table->timestamps();
 
             $table->unique(
-                ['source_id', 'contributor_id', 'role', 'bsc_source_contributor_role_unique']
+                ['source_id', 'contributor_id', 'role'],
+                'bsc_role_unique'
             );
 
             $table->index(
-                ['source_id', 'contributor_id', 'role', 'bsc_source_role_position_index']
+                ['source_id', 'role', 'position'],
+                'bsc_role_position_idx'
             );
         });
     }
