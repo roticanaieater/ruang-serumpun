@@ -126,8 +126,8 @@ function updateNavbarAesthetics() {
     mainNavbar.classList.remove('bg-transparent', 'border-transparent');
 
     navItemLinks.forEach(link => {
-      link.classList.remove('text-white', 'hover:text-sky-300');
-      link.classList.add('text-serumpun-dark', 'dark:text-slate-200', 'hover:text-sky-600', 'dark:hover:text-sky-400');
+      link.classList.remove('text-white');
+      link.classList.add('text-serumpun-dark', 'dark:text-slate-200');
     });
 
     navActionBtns.forEach(btn => {
@@ -153,8 +153,8 @@ function updateNavbarAesthetics() {
     mainNavbar.classList.add('bg-transparent', 'border-transparent');
 
     navItemLinks.forEach(link => {
-      link.classList.add('text-white', 'hover:text-sky-300');
-      link.classList.remove('text-serumpun-dark', 'dark:text-slate-200', 'hover:text-sky-600', 'dark:hover:text-sky-400');
+      link.classList.add('text-white');
+      link.classList.remove('text-serumpun-dark', 'dark:text-slate-200');
     });
 
     navActionBtns.forEach(btn => {
