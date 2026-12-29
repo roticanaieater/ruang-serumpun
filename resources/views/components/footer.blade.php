@@ -30,17 +30,17 @@
 
           <!-- Deretan Ikon Sosial Media Sesuai Contoh (X, Instagram, LinkedIn, GitHub) -->
           <div class="flex items-center gap-5 pt-1 text-slate-300 dark:text-serumpun-dark text-lg">
-            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="hover:text-serumpun-yellow dark:hover:text-serumpun-middark transition-colors" aria-label="Instagram Serumpun">
+            <a href="https://www.threads.com/@serumpun.ig" target="_blank" rel="noopener noreferrer" class="hover:text-serumpun-yellow dark:hover:text-serumpun-middark transition-colors" aria-label="Instagram Serumpun">
               <i class="fa-brands fa-instagram"></i>
             </a>
-            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="hover:text-serumpun-yellow dark:hover:text-serumpun-middark transition-colors" aria-label="Instagram Serumpun">
+            <a href="https://facebook.com/ruangserumpun" target="_blank" rel="noopener noreferrer" class="hover:text-serumpun-yellow dark:hover:text-serumpun-middark transition-colors" aria-label="Instagram Serumpun">
               <i class="fa-brands fa-facebook"></i>
             </a>
-            <a href="https://threads.com" target="_blank" rel="noopener noreferrer" class="hover:text-serumpun-yellow dark:hover:text-serumpun-middark transition-colors" aria-label="Instagram Serumpun">
+            <a href="https://www.threads.com/@serumpun.ig" target="_blank" rel="noopener noreferrer" class="hover:text-serumpun-yellow dark:hover:text-serumpun-middark transition-colors" aria-label="Instagram Serumpun">
               <i class="fa-brands fa-threads"></i>
             </a>
-            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="hover:text-serumpun-yellow dark:hover:text-serumpun-middark transition-colors" aria-label="Instagram Serumpun">
-              <i class="fa-brands fa-tiktok"></i>
+            <a href="https://x.com/RuangSerumpun" target="_blank" rel="noopener noreferrer" class="hover:text-serumpun-yellow dark:hover:text-serumpun-middark transition-colors" aria-label="Instagram Serumpun">
+              <i class="fa-brands fa-x-twitter"></i>
             </a>
           </div>
         </div>

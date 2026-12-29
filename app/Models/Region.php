@@ -18,6 +18,8 @@ class Region extends Model
         'country_code',
         'iso_code',
         'flag_path',
+        'short_code',
+        'subtitle',
         'sort_order',
         'is_selectable',
         'is_active',

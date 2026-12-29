@@ -1,0 +1,229 @@
+<?php
+
+namespace Database\Seeders;
+
+use App\Models\Region;
+use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
+
+class RegionSeeder extends Seeder
+{
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void
+    {
+        DB::transaction(function (): void {
+            $indonesia = $this->saveRegion([
+                'parent_id'=> null,
+                'name'=> 'Indonesia',
+                'slug'=> 'indonesia',
+                'region_type'=> 'country',
+                'region_group'=> 'indonesia',
+                'country_code'=> 'ID',
+                'iso_code'=> 'ID',
+                'flag_path'=> null,
+                'short_code'=> null,
+                'subtitle'=> null,
+                'sort_order'=> 1,
+                'is_selectable'=> false,
+                'is_active'=> true,
+            ]);
+
+            $malaysia = $this->saveRegion([
+                'parent_id'=> null,
+                'name'=> 'Malaysia',
+                'slug'=> 'malaysia',
+                'region_type'=> 'country',
+                'region_group'=> 'malaysia',
+                'country_code'=> 'MY',
+                'iso_code'=> 'MY',
+                'flag_path'=> null,
+                'short_code'=> null,
+                'subtitle'=> null,
+                'sort_order'=> 2,
+                'is_selectable'=> false,
+                'is_active'=> true,
+            ]);
+
+            $indonesiaProvinces = [
+                ['aceh', 'Aceh'],
+                ['sumatera-utara', 'Sumatera Utara'],
+                ['sumatera-barat', 'Sumatera Barat'],
+                ['riau', 'Riau'],
+                ['kepulauan-riau', 'Kepulauan Riau'],
+                ['jambi', 'Jambi'],
+                ['sumatera-selatan', 'Sumatera Selatan'],
+                ['bangka-belitung', 'Bangka Belitung'],
+                ['bengkulu', 'Bengkulu'],
+                ['lampung', 'Lampung'],
+                ['dki-jakarta', 'DKI Jakarta'],
+                ['jawa-barat', 'Jawa Barat'],
+                ['jawa-tengah', 'Jawa Tengah'],
+                ['di-yogyakarta', 'DI Yogyakarta'],
+                ['jawa-timur', 'Jawa Timur'],
+                ['banten', 'Banten'],
+                ['bali', 'Bali'],
+                ['nusa-tenggara-barat', 'Nusa Tenggara Barat'],
+                ['nusa-tenggara-timur', 'Nusa Tenggara Timur'],
+                ['kalimantan-barat', 'Kalimantan Barat'],
+                ['kalimantan-tengah', 'Kalimantan Tengah'],
+                ['kalimantan-selatan', 'Kalimantan Selatan'],
+                ['kalimantan-timur', 'Kalimantan Timur'],
+                ['kalimantan-utara', 'Kalimantan Utara'],
+                ['sulawesi-utara', 'Sulawesi Utara'],
+                ['gorontalo', 'Gorontalo'],
+                ['sulawesi-tengah', 'Sulawesi Tengah'],
+                ['sulawesi-barat', 'Sulawesi Barat'],
+                ['sulawesi-selatan', 'Sulawesi Selatan'],
+                ['sulawesi-tenggara', 'Sulawesi Tenggara'],
+                ['maluku', 'Maluku'],
+                ['maluku-utara', 'Maluku Utara'],
+                ['papua', 'Papua'],
+                ['papua-barat', 'Papua Barat'],
+                ['papua-selatan', 'Papua Selatan'],
+                ['papua-tengah', 'Papua Tengah'],
+                ['papua-pegunungan', 'Papua Pegunungan'],
+                ['papua-barat-daya', 'Papua Barat Daya'],
+            ];
+
+            forEach ($indonesiaProvinces as $index => [$slug, $name]) {
+                $this -> saveRegion([
+                    'parent_id'=> $indonesia->id,
+                    'name'=> $name,
+                    'slug'=> $slug,
+                    'region_type'=> 'province',
+                    'region_group'=> 'indonesia',
+                    'country_code'=> 'ID',
+                    'iso_code'=> null,
+                    'flag_path'=> null,
+                    'short_code'=> null,
+                    'subtitle'=> null,
+                    'sort_order'=> $index + 1,
+                    'is_selectable'=> true,
+                    'is_active'=> true,
+                ]);
+            };
+
+            $malaysiaStates = [
+                ['johor', 'Johor', 'JHR', 'johor.svg'],
+                ['kedah', 'Kedah', 'KDH', 'kedah.svg'],
+                ['kelantan', 'Kelantan', 'KTN', 'kelantan.svg'],
+                ['melaka', 'Melaka', 'MLK', 'melaka.svg'],
+                ['negeri-sembilan', 'Negeri Sembilan', 'NSN', 'negeri.svg'],
+                ['pahang', 'Pahang', 'PHG', 'pahang.svg'],
+                ['perak', 'Perak', 'PRK', 'perak.svg'],
+                ['perlis', 'Perlis', 'PLS', 'perlis.svg'],
+                ['pulau-pinang', 'Pulau Pinang', 'PNG', 'pulau-pinang.svg'],
+                ['sabah', 'Sabah', 'SBH', 'sabah.svg'],
+                ['sarawak', 'Sarawak', 'SWK', 'sarawak.svg'],
+                ['selangor', 'Selangor', 'SGR', 'selangor.svg'],
+                ['terengganu', 'Terengganu', 'TRG', 'terengganu.svg'],
+            ];
+
+            forEach ($malaysiaStates as $index => [$slug, $name, $shortCode, $flagFile]) {
+                $this -> saveRegion([
+                    'parent_id'=> $malaysia->id,
+                    'name'=> $name,
+                    'slug'=> $slug,
+                    'region_type'=> 'province',
+                    'region_group'=> 'malaysia',
+                    'country_code'=> 'MY',
+                    'iso_code'=> null,
+                    'flag_path'=> "images/flags/regions/{$flagFile}",
+                    'short_code'=> $shortCode,
+                    'subtitle'=> null,
+                    'sort_order'=> $index + 1,
+                    'is_selectable'=> true,
+                    'is_active'=> true,
+                ]);
+            };
+
+            $malaysiaFederalTerritories = [
+                ['kuala-lumpur', 'W.P. Kuala Lumpur', 'KUL', 'kuala_lumpur.svg'],
+                ['labuan', 'W.P. Labuan', 'LBN', 'labuan.svg'],
+                ['putrajaya', 'W.P. Putrajaya', 'PJY', 'putrajaya.svg'],
+            ];
+
+
+            forEach ($malaysiaFederalTerritories as $index => [$slug, $name, $shortCode, $flagFile]) {
+                $this -> saveRegion([
+                    'parent_id'=> $malaysia->id,
+                    'name'=> $name,
+                    'slug'=> $slug,
+                    'region_type'=> 'federal_territory',
+                    'region_group'=> 'malaysia',
+                    'country_code'=> 'MY',
+                    'iso_code'=> null,
+                    'flag_path'=> "images/flags/regions/{$flagFile}",
+                    'short_code'=> null,
+                    'subtitle'=> null,
+                    'sort_order'=> $index + 1,
+                    'is_selectable'=> true,
+                    'is_active'=> true,
+                ]);
+            };
+
+            $otherRegions = [
+                [
+                    'slug' => 'brunei',
+                    'name' => 'Brunei Darussalam',
+                    'subtitle' => 'Negara Brunei Darussalam',
+                    'country_code' => 'BN',
+                    'region_type' => 'country',
+                    'flag_file' => 'brunei.svg',
+                ],
+                [
+                    'slug' => 'singapura',
+                    'name' => 'Singapura',
+                    'subtitle' => 'Republik Singapura',
+                    'country_code' => 'SG',
+                    'region_type' => 'country',
+                    'flag_file' => 'singapor.svg',
+                ],
+                [
+                    'slug' => 'thailand-selatan',
+                    'name' => 'Thailand Selatan',
+                    'subtitle' => 'Patani, Yala, Narathiwat',
+                    'country_code' => 'TH',
+                    'region_type' => 'subregion',
+                    'flag_file' => 'patani.svg',
+                ],
+                [
+                    'slug' => 'timor-leste',
+                    'name' => 'Timor-Leste',
+                    'subtitle' => 'República Democrática de Timor-Leste',
+                    'country_code' => 'TL',
+                    'region_type' => 'country',
+                    'flag_file' => 'timor.svg',
+                ],
+            ];
+
+            foreach ($otherRegions as $index => $region){
+                $this->saveRegion([
+                    'parent_id' => null,
+                    'name' => $region['name'],
+                    'slug' => $region['slug'],
+                    'region_type' => $region['region_type'],
+                    'region_group' => 'lainnya',
+                    'country_code' => $region['country_code'],
+                    'iso_code' => null,
+                    'flag_path' => 'images/flags/countries/' . $region['flag_file'],
+                    'short_code' => null,
+                    'subtitle' => $region['subtitle'],
+                    'sort_order' => $index + 1,
+                    'is_selectable' => true,
+                    'is_active' => true,
+                ]);
+            }
+        });
+    }
+
+    private function saveRegion(array $attributes): Region {
+        return Region::updateOrCreate(
+            ['slug' => $attributes['slug']],
+            $attributes
+        );
+    }
+}
