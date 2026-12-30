@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Region;
 use Illuminate\Contracts\View\View;
 use App\Services\Bibliography\ChicagoNotesBibliographyFormatter;
 
@@ -163,11 +164,38 @@ class BibliographyController extends Controller
                 )
             );
 
+        // fetching all the active and selectable regions
+        $regionGroups = Region::query()
+            ->where('is_active', true)
+            ->where('is_selectable', true)
+            ->orderBy('sort_order')
+            ->orderBy('name')
+            ->get()
+            ->groupBy('region_group');
+
+        $indonesiaRegions = $regionGroups->get('indonesia', collect());
+
+        $malaysiaRegions = $regionGroups->get('malaysia', collect());
+
+        $malaysiaStates = $malaysiaRegions
+            ->where('region_type', 'province')
+            ->values();
+
+        $malaysiaFederalTerritories  = $malaysiaRegions
+            ->where('region_type', 'federal_territory')
+            ->values();
+
+        $otherRegions = $regionGroups->get('lainnya', collect());
+
         $sourceCount = count($sources);
 
         return view('pages.bibliography', compact(
             'groupedSources',
             'sourceCount',
+            'indonesiaRegions',
+            'malaysiaStates',
+            'malaysiaFederalTerritories',
+            'otherRegions',
         ));
     }
 }

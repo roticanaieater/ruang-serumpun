@@ -39,7 +39,12 @@
     </main>
 
     {{-- MODAL PEMILIHAN DAERAH --}}
-    <x-bibliography.region-modal />
+    <x-bibliography.region-modal 
+        :indonesia-regions="$indonesiaRegions"
+        :malaysia-states="$malaysiaStates"
+        :malaysia-federal-territories="$malaysiaFederalTerritories"
+        :other-regions="$otherRegions"
+    />
 
     {{-- NOTIFIKASI --}}
     <div id="bib-toast" role="status" aria-live="polite">

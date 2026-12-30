@@ -1,3 +1,10 @@
+@props([
+    'indonesiaRegions',
+    'malaysiaStates',
+    'malaysiFederalTerritories',
+    'otherRegions',
+])
+
 <div id="region-modal" class="fixed inset-0 z-[60] hidden" role="dialog" aria-modal="true"
     aria-labelledby="region-modal-title">
     <!-- Backdrop -->
@@ -82,7 +89,7 @@
                                     class="font-bold text-sm sm:text-[15px] text-serumpun-dark dark:text-white leading-tight">
                                     Indonesia
                                 </h3>
-                                <p class="text-[11px] text-kelabu-3 dark:text-kelabu-4">38 Provinsi</p>
+                                <p class="text-[11px] text-kelabu-3 dark:text-kelabu-4">{{ $indonesiaRegions->count() }} Provinsi</p>
                             </div>
                         </div>
                         <button type="button" data-clear-group="indonesia"
@@ -111,8 +118,9 @@
                                     class="font-bold text-sm sm:text-[15px] text-serumpun-dark dark:text-white leading-tight">
                                     Malaysia
                                 </h3>
-                                <p class="text-[11px] text-kelabu-3 dark:text-kelabu-4">13 Negeri &amp; 3 Wilayah
-                                    Persekutuan</p>
+                                <p class="text-[11px] text-kelabu-3 dark:text-kelabu-4">
+                                    {{ $malaysiaStates->count() }} Negeri &amp; {{ $malaysiaFederalTerritories->count() }} Wilayah Persekutuan
+                                </p>
                             </div>
                         </div>
                         <button type="button" data-clear-group="malaysia"
