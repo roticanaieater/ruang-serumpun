@@ -115,7 +115,7 @@ class RegionSeeder extends Seeder
                 ['pahang', 'Pahang', 'PHG', 'pahang.svg'],
                 ['perak', 'Perak', 'PRK', 'perak.svg'],
                 ['perlis', 'Perlis', 'PLS', 'perlis.svg'],
-                ['pulau-pinang', 'Pulau Pinang', 'PNG', 'pulau-pinang.svg'],
+                ['pulau-pinang', 'Pulau Pinang', 'PNG', 'pulaupinang.svg'],
                 ['sabah', 'Sabah', 'SBH', 'sabah.svg'],
                 ['sarawak', 'Sarawak', 'SWK', 'sarawak.svg'],
                 ['selangor', 'Selangor', 'SGR', 'selangor.svg'],

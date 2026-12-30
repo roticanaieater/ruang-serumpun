@@ -2,7 +2,7 @@
 @section('title', 'Bibliografi')
 @section('content')
 
-<div class="bibliography-page">
+<div class="bibliography-page bg-serumpun-bright dark:bg-serumpun-dark">
     <x-bibliography.hero :source-count="$sourceCount"/>
     <div class="lg:hidden">
         {{-- Navigasi alfabet mobile --}}
