@@ -1,11 +1,11 @@
 @extends('layouts.main')
 
 @section('content')
-    <x-hero />
-    <x-sejarah />
-    <x-budaya />
-    <x-falsafah />
-    <x-bergabung />
+    <x-home.hero />
+    <x-home.sejarah />
+    <x-home.budaya />
+    <x-home.falsafah />
+    <x-home.bergabung />
 @endsection
 
 @push('scripts')
