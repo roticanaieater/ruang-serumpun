@@ -107,19 +107,19 @@ class RegionSeeder extends Seeder
             };
 
             $malaysiaStates = [
-                ['johor', 'Johor', 'JHR', 'johor.svg'],
-                ['kedah', 'Kedah', 'KDH', 'kedah.svg'],
-                ['kelantan', 'Kelantan', 'KTN', 'kelantan.svg'],
-                ['melaka', 'Melaka', 'MLK', 'melaka.svg'],
-                ['negeri-sembilan', 'Negeri Sembilan', 'NSN', 'negeri.svg'],
-                ['pahang', 'Pahang', 'PHG', 'pahang.svg'],
-                ['perak', 'Perak', 'PRK', 'perak.svg'],
-                ['perlis', 'Perlis', 'PLS', 'perlis.svg'],
-                ['pulau-pinang', 'Pulau Pinang', 'PNG', 'pulaupinang.svg'],
-                ['sabah', 'Sabah', 'SBH', 'sabah.svg'],
-                ['sarawak', 'Sarawak', 'SWK', 'sarawak.svg'],
-                ['selangor', 'Selangor', 'SGR', 'selangor.svg'],
-                ['terengganu', 'Terengganu', 'TRG', 'terengganu.svg'],
+                ['johor', 'Johor', 'JHR', 'Flag_of_Johor.svg'],
+                ['kedah', 'Kedah', 'KDH', 'Flag_of_Kedah.svg'],
+                ['kelantan', 'Kelantan', 'KTN', 'Flag_of_Kelantan.svg'],
+                ['melaka', 'Melaka', 'MLK', 'Flag_of_Malacca.svg'],
+                ['negeri-sembilan', 'Negeri Sembilan', 'NSN', 'Flag_of_Negeri_Sembilan.svg'],
+                ['pahang', 'Pahang', 'PHG', 'Flag_of_Pahang.svg'],
+                ['perak', 'Perak', 'PRK', 'Flag_of_Perak.svg'],
+                ['perlis', 'Perlis', 'PLS', 'Flag_of_Perlis.svg'],
+                ['pulau-pinang', 'Pulau Pinang', 'PNG', 'Flag_of_Penang_(Malaysia).svg'],
+                ['sabah', 'Sabah', 'SBH', 'Flag_of_Sabah.svg'],
+                ['sarawak', 'Sarawak', 'SWK', 'Flag_of_Sarawak.svg'],
+                ['selangor', 'Selangor', 'SGR', 'Flag_of_Selangor.svg'],
+                ['terengganu', 'Terengganu', 'TRG', 'Flag_of_Terengganu.svg'],
             ];
 
             forEach ($malaysiaStates as $index => [$slug, $name, $shortCode, $flagFile]) {
@@ -141,9 +141,9 @@ class RegionSeeder extends Seeder
             };
 
             $malaysiaFederalTerritories = [
-                ['kuala-lumpur', 'W.P. Kuala Lumpur', 'KUL', 'kuala_lumpur.svg'],
-                ['labuan', 'W.P. Labuan', 'LBN', 'labuan.svg'],
-                ['putrajaya', 'W.P. Putrajaya', 'PJY', 'putrajaya.svg'],
+                ['kuala-lumpur', 'W.P. Kuala Lumpur', 'KUL', 'Flag_of_Kuala_Lumpur,_Malaysia.svg'],
+                ['labuan', 'W.P. Labuan', 'LBN', 'Flag_of_Labuan.svg'],
+                ['putrajaya', 'W.P. Putrajaya', 'PJY', 'Flag_of_Putrajaya.svg'],
             ];
 
 

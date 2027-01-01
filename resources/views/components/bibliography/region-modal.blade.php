@@ -97,23 +97,23 @@
                             Hapus pilihan Indonesia
                         </button>
                     </div>
-                    <div id="grid-indonesia"
-                        class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-4 gap-y-1.5">
-                        
+                    <div id="grid-indonesia" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-4 gap-y-1.5">
                         @foreach ($indonesiaRegions as $region)
-                            <button type="button" data-region="{{  $region->slug }}" aria-pressed="false"
-                                    class="region-item-btn w-full flex items-center justify-between gap-2 px-3 py-2 rounded-lg text-[13px] font-semibold text-left border border-transparent transition-all text-serumpun-dark dark:text-kelabu-5 hover:bg-kelabu-5/80 dark:hover:bg-serumpun-middark/80"
+                            <button type="button"
+                                data-region="{{ $region->slug }}"
+                                aria-pressed="false"
+                                class="region-item-btn w-full flex items-center justify-between gap-2 px-3 py-2 rounded-lg text-[13px] font-semibold text-left border border-transparent transition-all text-serumpun-dark dark:text-kelabu-5 hover:bg-kelabu-5/80 dark:hover:bg-serumpun-middark/80"
                             >
-                                <span>
-                                    <svg class="region-check w-4 h-4 shrink-0 opacity-0 text-kuning-2 dark:text-serumpun-yellow transition-opacity"
-                                        viewBox="0 0 20 20"
-                                        fill="currentColor"
-                                        aria-hidden="true">
-                                        <path fill-rule="evenodd"
-                                            d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
-                                            clip-rule="evenodd" />
-                                    </svg>
-                                </span>
+                            <span class="truncate">{{ $region->name }}</span>
+
+                            <svg class="region-check w-4 h-4 shrink-0 opacity-0 text-kuning-2 dark:text-serumpun-yellow transition-opacity"
+                                viewBox="0 0 20 20"
+                                fill="currentColor"
+                                aria-hidden="true">
+                                <path fill-rule="evenodd"
+                                    d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                                    clip-rule="evenodd" />
+                            </svg>
                             </button>
                         @endforeach
                     </div>
@@ -152,7 +152,34 @@
                     </p>
                     <div id="grid-malaysia-states"
                         class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-2 mb-6">
-                        <!-- Diisi via JS lengkap dengan slot bendera SVG 4:3 -->
+                        @foreach ($malaysiaStates as $region)
+                            <button
+                                type="button"
+                                data-region="{{ $region->slug }}"
+                                aria-pressed="false"
+                                class="region-item-btn w-full flex items-center justify-between gap-3 px-4 py-3 rounded-xl text-left border border-transparent transition-all text-serumpun-dark dark:text-kelabu-5 hover:bg-kelabu-5/80 dark:hover:bg-serumpun-middark/80"
+                            >
+                                <span class="flex items-center gap-3 min-w-0">
+                                    @if ($region->flag_path)
+                                        <img
+                                            src="{{ asset($region->flag_path) }}"
+                                            alt=""
+                                            class="w-15 aspect-[2/1] object-cover drop-shadow-[5_5px_5px_rgba(0,0,0,0.40)] rounded-sm shrink-0"
+                                            loading="lazy"
+                                        >
+                                    @endif
+                                    <span class="truncate">{{ $region->name }}</span>
+                                </span>
+                                <svg class="region-check w-4 h-4 shrink-0 opacity-0 text-kuning-2 dark:text-serumpun-yellow transition-opacity"
+                                    viewBox="0 0 20 20"
+                                    fill="currentColor"
+                                    aria-hidden="true">
+                                    <path fill-rule="evenodd"
+                                        d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                                        clip-rule="evenodd" />
+                                </svg>
+                            </button>
+                        @endforeach
                     </div>
 
                     <!-- Sub-kelompok: Wilayah Persekutuan -->
@@ -160,8 +187,39 @@
                         class="text-[11px] font-bold uppercase tracking-[0.14em] text-kelabu-3 dark:text-kelabu-4 mb-2.5">
                         Wilayah Persekutuan (3)
                     </p>
-                    <div id="grid-malaysia-ft" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-2">
-                        <!-- Diisi via JS lengkap dengan slot bendera SVG 4:3 -->
+                    <div id="grid-malaysia-ft"
+                        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-2">
+
+                        @foreach ($malaysiaFederalTerritories as $region)
+                            <button
+                                type="button"
+                                data-region="{{ $region->slug }}"
+                                aria-pressed="false"
+                                class="region-item-btn w-full flex items-center justify-between gap-2 px-3 py-2 rounded-lg text-[13px] font-semibold text-left border border-transparent transition-all text-serumpun-dark dark:text-kelabu-5 hover:bg-kelabu-5/80 dark:hover:bg-serumpun-middark/80"
+                            >
+                                <span class="flex items-center gap-3 min-w-0">
+                                    @if ($region->flag_path)
+                                        <img
+                                            src="{{ asset($region->flag_path) }}"
+                                            alt=""
+                                            class="w-15 aspect-[2/1] object-cover drop-shadow-[5_5px_5px_rgba(0,0,0,0.40)] rounded-sm shrink-0"
+                                            loading="lazy"
+                                        >
+                                    @endif
+                                    <span class="truncate">{{ $region->name }}</span>
+                                </span>
+
+                                <svg class="region-check w-4 h-4 shrink-0 opacity-0 text-kuning-2 dark:text-serumpun-yellow transition-opacity"
+                                    viewBox="0 0 20 20"
+                                    fill="currentColor"
+                                    aria-hidden="true">
+                                    <path fill-rule="evenodd"
+                                        d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                                        clip-rule="evenodd" />
+                                </svg>
+                            </button>
+                        @endforeach
+
                     </div>
 
                     <!-- Petunjuk Slot SVG 4:3 untuk pengembang -->
@@ -204,7 +262,40 @@
                         </button>
                     </div>
                     <div id="grid-lainnya" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-                        <!-- Diisi via JS lengkap dengan bendera SVG 4:3 -->
+
+                        @foreach ($otherRegions as $region)
+                            <button
+                                type="button"
+                                data-region="{{ $region->slug }}"
+                                aria-pressed="false"
+                                class="region-item-btn w-full flex items-center justify-between gap-3 px-4 py-3 rounded-xl text-left border border-transparent transition-all text-serumpun-dark dark:text-kelabu-5 hover:bg-kelabu-5/80 dark:hover:bg-serumpun-middark/80"
+                            >
+                                <span class="flex items-center gap-3 min-w-0">
+                                    @if ($region->flag_path)
+                                        <img
+                                            src="{{ asset($region->flag_path) }}"
+                                            alt=""
+                                            class="w-9 aspect-[4/3] object-cover rounded-sm ring-1 ring-black/15 shrink-0"
+                                            loading="lazy"
+                                        >
+                                    @endif
+
+                                    <span class="font-semibold text-[13px] truncate">
+                                        {{ $region->name }}
+                                    </span>
+                                </span>
+
+                                <svg class="region-check w-4 h-4 shrink-0 opacity-0 text-kuning-2 dark:text-serumpun-yellow transition-opacity"
+                                    viewBox="0 0 20 20"
+                                    fill="currentColor"
+                                    aria-hidden="true">
+                                    <path fill-rule="evenodd"
+                                        d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                                        clip-rule="evenodd" />
+                                </svg>
+                            </button>
+                        @endforeach
+
                     </div>
                 </div>
             </div>

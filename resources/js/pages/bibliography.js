@@ -41,7 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
 
         panels.forEach((panel) => {
-            panels.classList.toggle(
+            panel.classList.toggle(
                 'hidden',
                 panel.id !== `tab-panel-${activeTab}`
             );
