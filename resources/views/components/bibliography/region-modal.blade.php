@@ -1,7 +1,7 @@
 @props([
     'indonesiaRegions',
     'malaysiaStates',
-    'malaysiFederalTerritories',
+    'malaysiaFederalTerritories',
     'otherRegions',
 ])
 
@@ -99,7 +99,23 @@
                     </div>
                     <div id="grid-indonesia"
                         class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-4 gap-y-1.5">
-                        <!-- Diisi via JS -->
+                        
+                        @foreach ($indonesiaRegions as $region)
+                            <button type="button" data-region="{{  $region->slug }}" aria-pressed="false"
+                                    class="region-item-btn w-full flex items-center justify-between gap-2 px-3 py-2 rounded-lg text-[13px] font-semibold text-left border border-transparent transition-all text-serumpun-dark dark:text-kelabu-5 hover:bg-kelabu-5/80 dark:hover:bg-serumpun-middark/80"
+                            >
+                                <span>
+                                    <svg class="region-check w-4 h-4 shrink-0 opacity-0 text-kuning-2 dark:text-serumpun-yellow transition-opacity"
+                                        viewBox="0 0 20 20"
+                                        fill="currentColor"
+                                        aria-hidden="true">
+                                        <path fill-rule="evenodd"
+                                            d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                                            clip-rule="evenodd" />
+                                    </svg>
+                                </span>
+                            </button>
+                        @endforeach
                     </div>
                 </div>
 
