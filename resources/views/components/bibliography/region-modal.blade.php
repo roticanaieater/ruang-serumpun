@@ -80,10 +80,11 @@
                         class="flex flex-wrap items-center justify-between gap-3 mb-4 pb-3 border-b border-kelabu-5 dark:border-serumpun-middark">
                         <div class="flex items-center gap-3">
                             <!-- Slot Bendera Indonesia (Rasio 4:3) -> public/images/flags/countries/indonesia.svg -->
-                            <span
-                                class="w-8 flag-ratio-4-3 rounded-[3px] overflow-hidden ring-1 ring-black/15 dark:ring-white/20 shrink-0 shadow-xs"
-                                data-country-flag="id"
-                                data-flag-src="{{ asset('images/flags/countries/indonesia.svg') }}"></span>
+                            <img
+                                src="{{ asset('images/flags/countries/Flag_of_Indonesia.svg') }}"
+                                alt="Bendera Indonesia"
+                                class="h-8 object-contain rounded-[3px] ring-1 ring-black/15 dark:ring-white/20 shrink-0 shadow-xs"
+                            >
                             <div>
                                 <h3
                                     class="font-bold text-sm sm:text-[15px] text-serumpun-dark dark:text-white leading-tight">
@@ -125,10 +126,11 @@
                         class="flex flex-wrap items-center justify-between gap-3 mb-4 pb-3 border-b border-kelabu-5 dark:border-serumpun-middark">
                         <div class="flex items-center gap-3">
                             <!-- Slot Bendera Malaysia (Rasio 4:3) -> public/images/flags/countries/malaysia.svg -->
-                            <span
-                                class="w-8 flag-ratio-4-3 rounded-[3px] overflow-hidden ring-1 ring-black/15 dark:ring-white/20 shrink-0 shadow-xs"
-                                data-country-flag="my"
-                                data-flag-src="{{ asset('images/flags/countries/malaysia.svg') }}"></span>
+                            <img
+                                src="{{ asset('images/flags/countries/Flag_of_Malaysia.svg') }}"
+                                alt="Bendera Malaysia"
+                                class="h-8 object-contain rounded-[3px] ring-1 ring-black/15 dark:ring-white/20 shrink-0 shadow-xs"
+                            >
                             <div>
                                 <h3
                                     class="font-bold text-sm sm:text-[15px] text-serumpun-dark dark:text-white leading-tight">
@@ -164,7 +166,7 @@
                                         <img
                                             src="{{ asset($region->flag_path) }}"
                                             alt=""
-                                            class="w-15 aspect-[2/1] object-cover drop-shadow-[5_5px_5px_rgba(0,0,0,0.40)] rounded-sm shrink-0"
+                                            class="h-8 object-cover ring-1 ring-black/15 rounded-sm shrink-0"
                                             loading="lazy"
                                         >
                                     @endif
@@ -202,7 +204,7 @@
                                         <img
                                             src="{{ asset($region->flag_path) }}"
                                             alt=""
-                                            class="w-15 aspect-[2/1] object-cover drop-shadow-[5_5px_5px_rgba(0,0,0,0.40)] rounded-sm shrink-0"
+                                            class="w-15 object-cover ring-1 ring-black/15 rounded-sm shrink-0"
                                             loading="lazy"
                                         >
                                     @endif
@@ -220,26 +222,6 @@
                             </button>
                         @endforeach
 
-                    </div>
-
-                    <!-- Petunjuk Slot SVG 4:3 untuk pengembang -->
-                    <div
-                        class="mt-5 px-3.5 py-2.5 rounded-xl bg-kelabu-5/65 dark:bg-serumpun-dark/70 border border-dashed border-kelabu-4/70 dark:border-serumpun-middark text-[11.5px] text-kelabu-2 dark:text-kelabu-4 flex items-start gap-2">
-                        <svg class="w-4 h-4 shrink-0 mt-0.5 text-kuning-2 dark:text-serumpun-yellow"
-                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="12" cy="12" r="10" />
-                            <line x1="12" y1="16" x2="12" y2="12" />
-                            <line x1="12" y1="8" x2="12.01" y2="8" />
-                        </svg>
-                        <span>
-                            Setiap kotak berbingkai putus-putus adalah <strong>slot bendera SVG rasio 4:3</strong> yang
-                            siap diganti langsung dengan file SVG Anda di <code
-                                class="px-1 py-0.5 rounded bg-white dark:bg-serumpun-middark text-[10.5px]">public/images/flags/regions/</code>
-                            (lihat atribut <code
-                                class="px-1 py-0.5 rounded bg-white dark:bg-serumpun-middark text-[10.5px]">data-flag-src</code>
-                            pada tiap elemen).
-                        </span>
                     </div>
                 </div>
 
@@ -275,7 +257,7 @@
                                         <img
                                             src="{{ asset($region->flag_path) }}"
                                             alt=""
-                                            class="w-9 aspect-[4/3] object-cover rounded-sm ring-1 ring-black/15 shrink-0"
+                                            class="h-8 object-cover rounded-sm ring-1 ring-black/15 shrink-0"
                                             loading="lazy"
                                         >
                                     @endif

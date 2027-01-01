@@ -172,7 +172,7 @@ class RegionSeeder extends Seeder
                     'subtitle' => 'Negara Brunei Darussalam',
                     'country_code' => 'BN',
                     'region_type' => 'country',
-                    'flag_file' => 'brunei.svg',
+                    'flag_file' => 'Flag_of_Brunei.svg',
                 ],
                 [
                     'slug' => 'singapura',
@@ -180,7 +180,7 @@ class RegionSeeder extends Seeder
                     'subtitle' => 'Republik Singapura',
                     'country_code' => 'SG',
                     'region_type' => 'country',
-                    'flag_file' => 'singapor.svg',
+                    'flag_file' => 'Flag_of_Singapore.svg',
                 ],
                 [
                     'slug' => 'thailand-selatan',
@@ -196,7 +196,7 @@ class RegionSeeder extends Seeder
                     'subtitle' => 'República Democrática de Timor-Leste',
                     'country_code' => 'TL',
                     'region_type' => 'country',
-                    'flag_file' => 'timor.svg',
+                    'flag_file' => 'Flag_of_East_Timor.svg',
                 ],
             ];
 
